@@ -28669,10 +28669,6 @@
           {
             "value": 1,
             "element": 423
-          },
-          {
-            "value": 1,
-            "element": 482
           }
         ]
       },
@@ -28682,7 +28678,7 @@
         "h": [
           {
             "value": 1,
-            "element": 318
+            "element": 482
           }
         ]
       },
@@ -28754,7 +28750,12 @@
       },
       {
         "identifier": "own_goals",
-        "a": [],
+        "a": [
+          {
+            "value": 1,
+            "element": 526
+          }
+        ],
         "h": []
       }
     ],
@@ -29076,6 +29077,10 @@
           {
             "value": 1,
             "element": 382
+          },
+          {
+            "value": 1,
+            "element": 552
           }
         ],
         "h": [
@@ -29173,17 +29178,101 @@
     "code": 8986348,
     "event": 28,
     "finished": false,
-    "finished_provisional": false,
+    "finished_provisional": true,
     "id": 222,
     "kickoff_time": "2026-11-30T18:00:00Z",
-    "minutes": 0,
+    "minutes": 90,
     "provisional_start_time": false,
-    "started": false,
+    "started": true,
     "team_a": 5,
-    "team_a_score": null,
+    "team_a_score": 0,
     "team_h": 8,
-    "team_h_score": null,
-    "stats": [],
+    "team_h_score": 2,
+    "stats": [
+      {
+        "identifier": "goals_scored",
+        "a": [],
+        "h": [
+          {
+            "value": 1,
+            "element": 183
+          },
+          {
+            "value": 1,
+            "element": 240
+          }
+        ]
+      },
+      {
+        "identifier": "assists",
+        "a": [],
+        "h": [
+          {
+            "value": 1,
+            "element": 453
+          },
+          {
+            "value": 1,
+            "element": 512
+          }
+        ]
+      },
+      {
+        "identifier": "penalties_saved",
+        "a": [],
+        "h": []
+      },
+      {
+        "identifier": "penalties_missed",
+        "a": [],
+        "h": []
+      },
+      {
+        "identifier": "yellow_cards",
+        "a": [
+          {
+            "value": 1,
+            "element": 207
+          }
+        ],
+        "h": [
+          {
+            "value": 1,
+            "element": 162
+          }
+        ]
+      },
+      {
+        "identifier": "red_cards",
+        "a": [],
+        "h": []
+      },
+      {
+        "identifier": "saves",
+        "a": [
+          {
+            "value": 1,
+            "element": 88
+          }
+        ],
+        "h": [
+          {
+            "value": 2,
+            "element": 160
+          }
+        ]
+      },
+      {
+        "identifier": "bonus",
+        "a": [],
+        "h": []
+      },
+      {
+        "identifier": "own_goals",
+        "a": [],
+        "h": []
+      }
+    ],
     "tv_channel": "TV2P",
     "tickets_url": "https://lsk.ticketco.shop/",
     "forzify_id": 0
