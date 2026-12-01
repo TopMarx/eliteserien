@@ -296,14 +296,25 @@ gw,27,8,313,88873,Eirik Schulze,MID,10,False
 gw,27,9,252,1622993,Sander Risan Mørk,MID,9,False
 gw,27,10,141,1653564,Leander Næss Alvheim,FWD,12,False
 gw,27,11,133,1562899,Magnus Grødem,FWD,8,False
-season,,1,160,2057365,Pontus Dahlberg,GK,110,False
-season,,2,5,1728666,Fredrik Sjøvold,DEF,132,False
-season,,3,346,1662744,Henrik Heggheim,DEF,128,False
-season,,4,330,2050681,Alexander Warneryd,DEF,121,False
-season,,5,237,2060228,Amin Chiakha,MID,186,True
-season,,6,360,91490,Zlatko Tripic,MID,179,False
-season,,7,193,1601181,Emil Varhaugvik Breivik,MID,155,False
-season,,8,221,1688819,Emil Konradsen Ceïde,MID,155,False
-season,,9,405,2050493,Mathias Christensen,MID,145,False
-season,,10,356,2004140,Peter Christiansen,FWD,166,False
+gw,28,1,10,1865861,Nikita Haikin,GK,7,False
+gw,28,2,346,1662744,Henrik Heggheim,DEF,19,False
+gw,28,3,240,1536092,Stian Kristiansen,DEF,15,False
+gw,28,4,348,1926835,Gianni Ryan Stensness,DEF,14,False
+gw,28,5,5,1728666,Fredrik Sjøvold,DEF,13,False
+gw,28,6,15,1660385,Ole Didrik Blomberg,MID,21,True
+gw,28,7,75,2056398,Samuel Leach Holm,MID,15,False
+gw,28,8,360,91490,Zlatko Tripic,MID,15,False
+gw,28,9,336,1727392,Heine Åsen Larsen,MID,13,False
+gw,28,10,18,1602490,Jens Petter Hauge,MID,13,False
+gw,28,11,419,1900515,Marcus Haagensen Reed,FWD,12,False
+season,,1,160,2057365,Pontus Dahlberg,GK,116,False
+season,,2,346,1662744,Henrik Heggheim,DEF,147,False
+season,,3,5,1728666,Fredrik Sjøvold,DEF,145,False
+season,,4,330,2050681,Alexander Warneryd,DEF,122,False
+season,,5,237,2060228,Amin Chiakha,MID,195,True
+season,,6,360,91490,Zlatko Tripic,MID,194,False
+season,,7,221,1688819,Emil Konradsen Ceïde,MID,163,False
+season,,8,15,1660385,Ole Didrik Blomberg,MID,160,False
+season,,9,193,1601181,Emil Varhaugvik Breivik,MID,157,False
+season,,10,356,2004140,Peter Christiansen,FWD,171,False
 season,,11,414,1671654,Kristian Lonebu,FWD,119,False
