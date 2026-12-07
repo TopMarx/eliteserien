@@ -29766,17 +29766,132 @@
     "code": 8986357,
     "event": 29,
     "finished": false,
-    "finished_provisional": false,
+    "finished_provisional": true,
     "id": 227,
     "kickoff_time": "2026-12-06T13:30:00Z",
-    "minutes": 0,
+    "minutes": 90,
     "provisional_start_time": false,
-    "started": false,
+    "started": true,
     "team_a": 3,
-    "team_a_score": null,
+    "team_a_score": 2,
     "team_h": 12,
-    "team_h_score": null,
-    "stats": [],
+    "team_h_score": 3,
+    "stats": [
+      {
+        "identifier": "goals_scored",
+        "a": [
+          {
+            "value": 1,
+            "element": 28
+          },
+          {
+            "value": 1,
+            "element": 50
+          }
+        ],
+        "h": [
+          {
+            "value": 2,
+            "element": 270
+          },
+          {
+            "value": 1,
+            "element": 260
+          }
+        ]
+      },
+      {
+        "identifier": "assists",
+        "a": [
+          {
+            "value": 2,
+            "element": 29
+          }
+        ],
+        "h": [
+          {
+            "value": 1,
+            "element": 260
+          },
+          {
+            "value": 1,
+            "element": 278
+          },
+          {
+            "value": 1,
+            "element": 282
+          }
+        ]
+      },
+      {
+        "identifier": "penalties_saved",
+        "a": [],
+        "h": []
+      },
+      {
+        "identifier": "penalties_missed",
+        "a": [],
+        "h": []
+      },
+      {
+        "identifier": "yellow_cards",
+        "a": [
+          {
+            "value": 1,
+            "element": 423
+          }
+        ],
+        "h": [
+          {
+            "value": 1,
+            "element": 260
+          }
+        ]
+      },
+      {
+        "identifier": "red_cards",
+        "a": [],
+        "h": []
+      },
+      {
+        "identifier": "saves",
+        "a": [
+          {
+            "value": 3,
+            "element": 33
+          }
+        ],
+        "h": [
+          {
+            "value": 1,
+            "element": 273
+          }
+        ]
+      },
+      {
+        "identifier": "bonus",
+        "a": [],
+        "h": [
+          {
+            "value": 3,
+            "element": 270
+          },
+          {
+            "value": 2,
+            "element": 460
+          },
+          {
+            "value": 1,
+            "element": 284
+          }
+        ]
+      },
+      {
+        "identifier": "own_goals",
+        "a": [],
+        "h": []
+      }
+    ],
     "tv_channel": "TV2P",
     "tickets_url": "https://sarpsborg08.ticketco.events/no/nb",
     "forzify_id": 0
@@ -29785,17 +29900,132 @@
     "code": 8986354,
     "event": 29,
     "finished": false,
-    "finished_provisional": false,
+    "finished_provisional": true,
     "id": 230,
     "kickoff_time": "2026-12-06T16:00:00Z",
-    "minutes": 0,
+    "minutes": 90,
     "provisional_start_time": false,
-    "started": false,
+    "started": true,
     "team_a": 4,
-    "team_a_score": null,
+    "team_a_score": 1,
     "team_h": 6,
-    "team_h_score": null,
-    "stats": [],
+    "team_h_score": 2,
+    "stats": [
+      {
+        "identifier": "goals_scored",
+        "a": [
+          {
+            "value": 1,
+            "element": 65
+          }
+        ],
+        "h": [
+          {
+            "value": 1,
+            "element": 111
+          },
+          {
+            "value": 1,
+            "element": 133
+          }
+        ]
+      },
+      {
+        "identifier": "assists",
+        "a": [
+          {
+            "value": 1,
+            "element": 59
+          }
+        ],
+        "h": [
+          {
+            "value": 1,
+            "element": 120
+          },
+          {
+            "value": 1,
+            "element": 123
+          }
+        ]
+      },
+      {
+        "identifier": "penalties_saved",
+        "a": [],
+        "h": []
+      },
+      {
+        "identifier": "penalties_missed",
+        "a": [],
+        "h": []
+      },
+      {
+        "identifier": "yellow_cards",
+        "a": [
+          {
+            "value": 1,
+            "element": 59
+          },
+          {
+            "value": 1,
+            "element": 75
+          },
+          {
+            "value": 1,
+            "element": 77
+          }
+        ],
+        "h": [
+          {
+            "value": 1,
+            "element": 122
+          }
+        ]
+      },
+      {
+        "identifier": "red_cards",
+        "a": [],
+        "h": []
+      },
+      {
+        "identifier": "saves",
+        "a": [
+          {
+            "value": 3,
+            "element": 54
+          }
+        ],
+        "h": [
+          {
+            "value": 4,
+            "element": 115
+          }
+        ]
+      },
+      {
+        "identifier": "bonus",
+        "a": [],
+        "h": [
+          {
+            "value": 3,
+            "element": 111
+          },
+          {
+            "value": 2,
+            "element": 120
+          },
+          {
+            "value": 1,
+            "element": 112
+          }
+        ]
+      },
+      {
+        "identifier": "own_goals",
+        "a": [],
+        "h": []
+      }
+    ],
     "tv_channel": "TV2P",
     "tickets_url": "https://kaaffa.ticketco.shop/",
     "forzify_id": 0
@@ -29804,17 +30034,134 @@
     "code": 8986355,
     "event": 29,
     "finished": false,
-    "finished_provisional": false,
+    "finished_provisional": true,
     "id": 225,
     "kickoff_time": "2026-12-06T16:00:00Z",
-    "minutes": 0,
+    "minutes": 90,
     "provisional_start_time": false,
-    "started": false,
+    "started": true,
     "team_a": 8,
-    "team_a_score": null,
+    "team_a_score": 0,
     "team_h": 7,
-    "team_h_score": null,
-    "stats": [],
+    "team_h_score": 4,
+    "stats": [
+      {
+        "identifier": "goals_scored",
+        "a": [],
+        "h": [
+          {
+            "value": 1,
+            "element": 135
+          },
+          {
+            "value": 1,
+            "element": 155
+          },
+          {
+            "value": 1,
+            "element": 157
+          },
+          {
+            "value": 1,
+            "element": 476
+          }
+        ]
+      },
+      {
+        "identifier": "assists",
+        "a": [],
+        "h": [
+          {
+            "value": 2,
+            "element": 499
+          },
+          {
+            "value": 1,
+            "element": 141
+          },
+          {
+            "value": 1,
+            "element": 526
+          }
+        ]
+      },
+      {
+        "identifier": "penalties_saved",
+        "a": [],
+        "h": []
+      },
+      {
+        "identifier": "penalties_missed",
+        "a": [],
+        "h": []
+      },
+      {
+        "identifier": "yellow_cards",
+        "a": [
+          {
+            "value": 1,
+            "element": 181
+          },
+          {
+            "value": 1,
+            "element": 240
+          },
+          {
+            "value": 1,
+            "element": 512
+          }
+        ],
+        "h": [
+          {
+            "value": 1,
+            "element": 135
+          }
+        ]
+      },
+      {
+        "identifier": "red_cards",
+        "a": [],
+        "h": []
+      },
+      {
+        "identifier": "saves",
+        "a": [
+          {
+            "value": 3,
+            "element": 160
+          }
+        ],
+        "h": [
+          {
+            "value": 5,
+            "element": 144
+          }
+        ]
+      },
+      {
+        "identifier": "bonus",
+        "a": [],
+        "h": [
+          {
+            "value": 3,
+            "element": 155
+          },
+          {
+            "value": 2,
+            "element": 157
+          },
+          {
+            "value": 1,
+            "element": 135
+          }
+        ]
+      },
+      {
+        "identifier": "own_goals",
+        "a": [],
+        "h": []
+      }
+    ],
     "tv_channel": "TV2P",
     "tickets_url": "https://kristiansundbk.ticketco.events/no/nb",
     "forzify_id": 0
@@ -29823,17 +30170,139 @@
     "code": 8986358,
     "event": 29,
     "finished": false,
-    "finished_provisional": false,
+    "finished_provisional": true,
     "id": 226,
     "kickoff_time": "2026-12-06T16:00:00Z",
-    "minutes": 0,
+    "minutes": 90,
     "provisional_start_time": false,
-    "started": false,
+    "started": true,
     "team_a": 13,
-    "team_a_score": null,
+    "team_a_score": 0,
     "team_h": 14,
-    "team_h_score": null,
-    "stats": [],
+    "team_h_score": 5,
+    "stats": [
+      {
+        "identifier": "goals_scored",
+        "a": [],
+        "h": [
+          {
+            "value": 2,
+            "element": 331
+          },
+          {
+            "value": 1,
+            "element": 325
+          },
+          {
+            "value": 1,
+            "element": 477
+          }
+        ]
+      },
+      {
+        "identifier": "assists",
+        "a": [],
+        "h": [
+          {
+            "value": 2,
+            "element": 317
+          },
+          {
+            "value": 1,
+            "element": 330
+          },
+          {
+            "value": 1,
+            "element": 334
+          },
+          {
+            "value": 1,
+            "element": 524
+          }
+        ]
+      },
+      {
+        "identifier": "penalties_saved",
+        "a": [],
+        "h": []
+      },
+      {
+        "identifier": "penalties_missed",
+        "a": [],
+        "h": []
+      },
+      {
+        "identifier": "yellow_cards",
+        "a": [
+          {
+            "value": 1,
+            "element": 298
+          },
+          {
+            "value": 1,
+            "element": 301
+          },
+          {
+            "value": 1,
+            "element": 304
+          }
+        ],
+        "h": [
+          {
+            "value": 1,
+            "element": 323
+          }
+        ]
+      },
+      {
+        "identifier": "red_cards",
+        "a": [],
+        "h": []
+      },
+      {
+        "identifier": "saves",
+        "a": [
+          {
+            "value": 5,
+            "element": 368
+          }
+        ],
+        "h": [
+          {
+            "value": 3,
+            "element": 322
+          }
+        ]
+      },
+      {
+        "identifier": "bonus",
+        "a": [],
+        "h": [
+          {
+            "value": 3,
+            "element": 331
+          },
+          {
+            "value": 2,
+            "element": 317
+          },
+          {
+            "value": 1,
+            "element": 325
+          }
+        ]
+      },
+      {
+        "identifier": "own_goals",
+        "a": [
+          {
+            "value": 1,
+            "element": 295
+          }
+        ],
+        "h": []
+      }
+    ],
     "tv_channel": "TV2P",
     "tickets_url": "https://til.ticketco.shop/",
     "forzify_id": 0
@@ -29842,17 +30311,143 @@
     "code": 8986353,
     "event": 29,
     "finished": false,
-    "finished_provisional": false,
+    "finished_provisional": true,
     "id": 231,
     "kickoff_time": "2026-12-06T18:15:00Z",
-    "minutes": 0,
+    "minutes": 90,
     "provisional_start_time": false,
-    "started": false,
+    "started": true,
     "team_a": 11,
-    "team_a_score": null,
+    "team_a_score": 3,
     "team_h": 5,
-    "team_h_score": null,
-    "stats": [],
+    "team_h_score": 3,
+    "stats": [
+      {
+        "identifier": "goals_scored",
+        "a": [
+          {
+            "value": 1,
+            "element": 242
+          },
+          {
+            "value": 1,
+            "element": 256
+          },
+          {
+            "value": 1,
+            "element": 487
+          }
+        ],
+        "h": [
+          {
+            "value": 1,
+            "element": 85
+          },
+          {
+            "value": 1,
+            "element": 92
+          },
+          {
+            "value": 1,
+            "element": 100
+          }
+        ]
+      },
+      {
+        "identifier": "assists",
+        "a": [
+          {
+            "value": 1,
+            "element": 27
+          },
+          {
+            "value": 1,
+            "element": 244
+          },
+          {
+            "value": 1,
+            "element": 251
+          }
+        ],
+        "h": [
+          {
+            "value": 2,
+            "element": 73
+          },
+          {
+            "value": 1,
+            "element": 102
+          }
+        ]
+      },
+      {
+        "identifier": "penalties_saved",
+        "a": [],
+        "h": []
+      },
+      {
+        "identifier": "penalties_missed",
+        "a": [],
+        "h": []
+      },
+      {
+        "identifier": "yellow_cards",
+        "a": [
+          {
+            "value": 1,
+            "element": 26
+          },
+          {
+            "value": 1,
+            "element": 27
+          },
+          {
+            "value": 1,
+            "element": 254
+          }
+        ],
+        "h": [
+          {
+            "value": 1,
+            "element": 81
+          },
+          {
+            "value": 1,
+            "element": 531
+          }
+        ]
+      },
+      {
+        "identifier": "red_cards",
+        "a": [],
+        "h": []
+      },
+      {
+        "identifier": "saves",
+        "a": [
+          {
+            "value": 7,
+            "element": 246
+          }
+        ],
+        "h": [
+          {
+            "value": 1,
+            "element": 88
+          }
+        ]
+      },
+      {
+        "identifier": "bonus",
+        "a": [],
+        "h": []
+      },
+      {
+        "identifier": "own_goals",
+        "a": [],
+        "h": []
+      }
+    ],
     "tv_channel": "TV2P",
     "tickets_url": "https://hamkam.ticketco.shop/",
     "forzify_id": 0

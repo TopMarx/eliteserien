@@ -3,20 +3,20 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 2,1556766,Odin,Bjørtuft,Bjørtuft,,2,4,Bodø/Glimt,B/G,2,DEF,a,,2545,0,2,13,26,0,0,0,1,0,0,3,0.000000,110,68,15.2
 3,1579921,Jostein,Gundersen,Gundersen,,2,4,Bodø/Glimt,B/G,2,DEF,a,,920,0,0,5,10,0,0,0,0,0,0,2,0.000000,42,59,2.8
 4,2005319,Villads,Nielsen,Nielsen,,2,4,Bodø/Glimt,B/G,2,DEF,a,,460,0,1,2,4,0,0,0,0,0,0,0,0.000000,22,48,0.2
-5,1728666,Fredrik,Sjøvold,Sjøvold,,2,4,Bodø/Glimt,B/G,2,DEF,a,,2490,4,4,14,24,0,0,0,1,0,0,9,0.000000,150,79,38.5
+5,1728666,Fredrik,Sjøvold,Sjøvold,,2,4,Bodø/Glimt,B/G,2,DEF,a,,2490,4,4,14,24,0,0,0,1,0,0,9,0.000000,150,79,38.6
 6,2027329,Mikkel,Bro Hansen,Bro,,2,4,Bodø/Glimt,B/G,4,FWD,u,Overgang til PSV,54,1,0,0,0,0,0,0,1,0,0,0,0.000000,9,60,0.1
-7,1613544,Andreas,Helmersen,Helmersen,,2,4,Bodø/Glimt,B/G,4,FWD,a,,1142,15,4,3,13,0,0,1,2,0,0,11,0.000000,115,83,16.3
-8,1965455,Kasper,Høgh,Høgh,,2,4,Bodø/Glimt,B/G,4,FWD,u,Overgang til Celtic,928,7,7,8,9,0,0,0,0,0,0,7,0.000000,80,117,27.8
+7,1613544,Andreas,Helmersen,Helmersen,,2,4,Bodø/Glimt,B/G,4,FWD,a,,1142,15,4,3,13,0,0,1,2,0,0,11,0.000000,115,83,16.5
+8,1965455,Kasper,Høgh,Høgh,,2,4,Bodø/Glimt,B/G,4,FWD,u,Overgang til Celtic,928,7,7,8,9,0,0,0,0,0,0,7,0.000000,80,117,27.7
 9,1592582,Julian,Faye Lund,Faye,,2,4,Bodø/Glimt,B/G,1,GK,a,,180,0,0,0,4,0,0,0,0,0,2,0,0.000000,2,38,0.2
 10,1865861,Nikita,Haikin,Haikin,,2,4,Bodø/Glimt,B/G,1,GK,a,,2430,0,0,13,22,0,0,0,0,0,59,1,0.000000,112,58,23.7
 11,1857321,Isak,Sjong,Sjong,,2,4,Bodø/Glimt,B/G,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,40,0.1
 12,1723183,Sondre,Auklend,Auklend,,2,4,Bodø/Glimt,B/G,3,MID,a,,1851,1,7,8,17,1,0,0,3,0,0,9,0.000000,84,66,0.9
 13,1534602,Daniel,Bassi,Bassi,,8,177,Lillestrøm,LSK,3,MID,i,Smell - Ute på ubestemt tid,601,0,2,1,13,0,0,0,0,0,0,0,0.000000,28,65,0.1
-14,291448,Patrick,Berg,Berg,,2,4,Bodø/Glimt,B/G,3,MID,a,,2328,3,3,11,24,0,0,0,1,0,0,19,0.000000,106,90,12.4
-15,1660385,Ole Didrik,Blomberg,Blomberg,,2,4,Bodø/Glimt,B/G,3,MID,a,,2171,11,8,13,20,0,0,0,2,0,0,17,0.000000,162,101,17.4
+14,291448,Patrick,Berg,Berg,,2,4,Bodø/Glimt,B/G,3,MID,a,,2328,3,3,11,24,0,0,0,1,0,0,19,0.000000,106,90,12.5
+15,1660385,Ole Didrik,Blomberg,Blomberg,,2,4,Bodø/Glimt,B/G,3,MID,a,,2171,11,8,13,20,0,0,0,2,0,0,17,0.000000,162,101,17.6
 16,1612262,Sondre,Brunstad Fet,Fet,,2,4,Bodø/Glimt,B/G,3,MID,a,,1909,4,7,11,16,0,0,0,1,0,0,5,0.000000,105,80,2.9
 17,1677946,Håkon,Evjen,Evjen,,2,4,Bodø/Glimt,B/G,3,MID,i,Kne - Trolig ute resten av sesongen,745,5,2,5,7,0,0,0,1,0,0,12,0.000000,68,80,5.9
-18,1602490,Jens Petter,Hauge,Hauge,,2,4,Bodø/Glimt,B/G,3,MID,a,,1808,8,8,10,15,0,0,0,1,0,0,14,0.000000,134,105,15.6
+18,1602490,Jens Petter,Hauge,Hauge,,2,4,Bodø/Glimt,B/G,3,MID,a,,1808,8,8,10,15,0,0,0,1,0,0,14,0.000000,134,105,15.8
 19,1701315,Isak,Dybvik Määttä,Määttä,,2,4,Bodø/Glimt,B/G,3,MID,a,,1261,1,0,7,11,0,0,0,0,0,0,4,0.000000,56,64,0.2
 20,169661,Ulrik,Saltnes,Saltnes,,2,4,Bodø/Glimt,B/G,3,MID,a,,519,0,2,2,8,0,0,0,0,0,0,0,0.000000,29,79,0.6
 21,43126,Haitam,Aleesami,Aleesami,,2,4,Bodø/Glimt,B/G,2,DEF,a,,1289,1,0,7,12,0,0,0,0,0,0,5,0.000000,68,54,1.9
@@ -24,73 +24,73 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 23,2050499,Anders,Klynge,Klynge,,2,4,Bodø/Glimt,B/G,3,MID,u,Overgang til Jagiellonia Białystok,153,1,0,1,2,0,0,0,0,0,0,0,0.000000,13,55,0.0
 24,4082898,Gift,Sunday,Sunday,,2,4,Bodø/Glimt,B/G,3,MID,u,På lån til FC KTP,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,50,0.0
 25,1579765,August,Mikkelsen,Mikkelsen,,2,4,Bodø/Glimt,B/G,3,MID,d,Lyske - 25 % sjanse for å spille,6,0,0,0,0,0,0,0,0,0,0,0,0.000000,1,55,0.0
-26,1711450,Martin,Hellan,Hellan,,11,195,Sandefjord,SAN,2,DEF,a,,318,0,1,0,6,0,0,0,0,0,0,0,0.000000,17,43,0.2
-27,1787724,Rasmus,Holten,Holten,,11,195,Sandefjord,SAN,2,DEF,a,,1483,1,0,2,30,0,0,0,1,0,0,2,0.000000,42,44,0.4
-28,1565712,Fredrik,Pallesen Knudsen,Pallesen,,3,298,Brann,BRA,2,DEF,a,,2191,0,0,3,41,0,0,0,3,0,0,1,0.000000,46,47,3.1
-29,113596,Joachim,Soltvedt,Soltvedt,,3,298,Brann,BRA,2,DEF,a,,2063,4,7,3,38,0,0,1,2,0,0,6,0.000000,95,60,22.8
-30,1807281,Jonas,Torsvik,Torsvik,,3,298,Brann,BRA,2,DEF,a,,381,1,1,0,10,0,0,0,2,0,0,0,0.000000,19,49,0.3
+26,1711450,Martin,Hellan,Hellan,,11,195,Sandefjord,SAN,2,DEF,a,,356,0,1,0,8,0,0,0,1,0,0,0,0.000000,16,43,0.2
+27,1787724,Rasmus,Holten,Holten,,11,195,Sandefjord,SAN,2,DEF,a,,1573,1,1,2,33,0,0,0,2,0,0,2,0.000000,45,44,0.4
+28,1565712,Fredrik,Pallesen Knudsen,Pallesen,,3,298,Brann,BRA,2,DEF,d,Hode - 50 % sjanse for å spille,2236,1,0,3,42,0,0,0,3,0,0,1,0.000000,53,47,3.1
+29,113596,Joachim,Soltvedt,Soltvedt,,3,298,Brann,BRA,2,DEF,a,,2153,4,9,3,41,0,0,1,2,0,0,6,0.000000,102,60,22.9
+30,1807281,Jonas,Torsvik,Torsvik,,3,298,Brann,BRA,2,DEF,d,Smell - 50 % sjanse for å spille,381,1,1,0,10,0,0,0,2,0,0,0,0.000000,19,49,0.3
 31,114647,Bård,Finne,Finne,,3,298,Brann,BRA,4,FWD,a,,662,6,2,0,14,0,0,0,0,0,0,4,0.000000,59,62,8.9
 32,306458,Mathias,Dyngeland,Dyngeland,,3,298,Brann,BRA,1,GK,a,,1350,0,0,3,24,0,0,0,1,0,44,0,0.000000,42,50,7.9
-33,1622520,Simen,Vidtun Nilsen,Vidtun Nilsen,,3,298,Brann,BRA,1,GK,a,,1170,0,0,1,23,0,1,0,1,0,42,5,0.000000,39,42,2.9
+33,1622520,Simen,Vidtun Nilsen,Vidtun Nilsen,,3,298,Brann,BRA,1,GK,a,,1260,0,0,1,26,0,1,0,1,0,45,5,0.000000,41,42,2.9
 34,1887100,Mathias,Klausen,Klausen,,3,298,Brann,BRA,1,GK,u,På lån til Åsane,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,40,0.1
-35,1564737,Niklas,Castro,Castro,,3,298,Brann,BRA,3,MID,a,,1077,2,3,3,20,0,0,0,4,0,0,8,0.000000,51,73,1.1
+35,1564737,Niklas,Castro,Castro,,3,298,Brann,BRA,3,MID,a,,1139,2,3,3,23,0,0,0,4,0,0,8,0.000000,53,73,1.1
 36,1771907,Markus,Haaland,Haaland,,3,298,Brann,BRA,3,MID,u,På lån til Häcken,267,2,0,0,5,0,0,0,0,0,0,0,0.000000,20,57,0.5
 37,1608592,Felix,Horn Myhre,Horn Myhre,,3,298,Brann,BRA,3,MID,u,Overgang til West Bromwich,1350,2,3,1,25,0,0,0,2,0,0,11,0.000000,59,72,15.9
-38,1552945,Ulrik,Mathisen,Mathisen,,3,298,Brann,BRA,3,MID,a,,1181,2,6,4,22,0,0,0,0,0,0,4,0.000000,69,74,1.7
+38,1552945,Ulrik,Mathisen,Mathisen,,3,298,Brann,BRA,3,MID,a,,1243,2,6,4,25,0,0,0,0,0,0,4,0.000000,71,74,1.7
 39,1562640,Thore,Baardsen Pedersen,Pedersen,,3,298,Brann,BRA,3,MID,i,Smell - Ute på ubestemt tid,1577,0,0,3,31,0,0,0,3,0,0,0,0.000000,38,44,0.5
 40,1835815,Lars,Remmem,Remmem,,3,298,Brann,BRA,3,MID,u,På lån til Haugesund,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,45,0.0
 41,1584945,Sakarias,Opsahl,Opsahl,,3,298,Brann,BRA,3,MID,i,Smell - Ute resten av sesongen,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,42,0.0
 42,1574301,Mads,Berg Sande,Sande,,3,298,Brann,BRA,3,MID,u,Overgang til Kongsvinger,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,50,0.1
-43,2030843,Eggert Aron,Gudmundsson,Gudmundsson,,3,298,Brann,BRA,3,MID,i,Legg - Ute på ubestemt tid,560,1,0,2,9,0,0,0,1,0,0,0,0.000000,21,64,0.4
+43,2030843,Eggert Aron,Gudmundsson,Gudmundsson,,3,298,Brann,BRA,3,MID,a,,605,1,0,2,10,0,0,0,1,0,0,0,0.000000,22,64,0.4
 44,2032537,Denzel,De Roeve,De Roeve,,3,298,Brann,BRA,2,DEF,u,Overgang til Union Saint-Gilloise,944,1,2,2,16,0,0,0,1,0,0,2,0.000000,38,59,7.7
-45,1619032,Noah,Holm,Noah,,3,298,Brann,BRA,4,FWD,a,,2016,9,3,4,40,0,0,0,5,0,0,13,0.000000,102,76,17.7
-46,2050502,Jacob Lungi,Sørensen,Sørensen,,3,298,Brann,BRA,3,MID,i,Ankel - Trolig ute resten av sesongen,1591,0,1,4,25,0,0,0,4,0,0,1,0.000000,41,43,1.5
-47,2050406,Sævar Atli,Magnússon,Magnússon,,3,298,Brann,BRA,3,MID,a,,577,0,0,1,14,0,0,0,1,0,0,0,0.000000,18,89,0.2
-48,20663,Vetle,Dragsnes,Dragsnes,,3,298,Brann,BRA,2,DEF,a,,1365,1,0,3,24,0,0,0,1,0,0,1,0.000000,47,46,0.9
+45,1619032,Noah,Holm,Noah,,3,298,Brann,BRA,4,FWD,a,,2090,9,3,4,43,0,0,0,5,0,0,13,0.000000,104,76,17.7
+46,2050502,Jacob Lungi,Sørensen,Sørensen,,3,298,Brann,BRA,3,MID,i,Ankel - Trolig ute resten av sesongen,1591,0,1,4,25,0,0,0,4,0,0,1,0.000000,41,43,1.4
+47,2050406,Sævar Atli,Magnússon,Magnússon,,3,298,Brann,BRA,3,MID,a,,592,0,0,1,14,0,0,0,1,0,0,0,0.000000,19,89,0.2
+48,20663,Vetle,Dragsnes,Dragsnes,,3,298,Brann,BRA,2,DEF,a,,1410,1,0,3,26,0,0,0,1,0,0,1,0.000000,47,46,0.9
 49,2051596,Nana,Boakye,Boakye,,3,298,Brann,BRA,2,DEF,i,Kne - Ute resten av sesongen,135,0,0,0,4,0,0,0,0,0,0,0,0.000000,2,48,0.6
-50,1958337,Kristall,Máni Ingason,Ingason,,3,298,Brann,BRA,3,MID,a,,1552,9,5,5,25,0,0,0,3,1,0,10,0.000000,110,65,5.7
+50,1958337,Kristall,Máni Ingason,Ingason,,3,298,Brann,BRA,3,MID,a,,1642,10,5,5,28,0,0,0,3,1,0,10,0.000000,117,65,5.8
 51,2060091,Jón Dagur,Thorsteinsson,Thorsteinsson,,3,298,Brann,BRA,3,MID,u,Lån avsluttet,819,2,3,2,15,0,0,0,3,0,0,3,0.000000,41,78,3.3
-52,1757446,Niklas,Jensen Wassberg,Wassberg,,3,298,Brann,BRA,3,MID,a,,1305,0,1,2,29,0,0,0,3,0,0,2,0.000000,40,53,0.2
+52,1757446,Niklas,Jensen Wassberg,Wassberg,,3,298,Brann,BRA,3,MID,a,,1395,0,1,2,32,0,0,0,3,0,0,2,0.000000,42,53,0.2
 53,1817717,Jesper,Eikrem,Eikrem,,3,298,Brann,BRA,3,MID,u,Lån til Åsane,4,0,0,0,0,0,0,0,0,0,0,0,0.000000,1,50,0.1
-54,1837000,Martin,Børsheim,Børsheim,,4,117,Fredrikstad,FFK,1,GK,a,,2520,0,0,4,49,0,0,0,3,0,90,7,0.000000,80,48,7.4
-55,1572205,Daniel,Eid,Eid,,4,117,Fredrikstad,FFK,2,DEF,a,,2307,2,4,4,39,0,0,0,4,0,0,8,0.000000,83,56,6.0
+54,1837000,Martin,Børsheim,Børsheim,,4,117,Fredrikstad,FFK,1,GK,a,,2610,0,0,4,51,0,0,0,3,0,93,7,0.000000,82,48,7.4
+55,1572205,Daniel,Eid,Eid,,4,117,Fredrikstad,FFK,2,DEF,a,,2397,2,4,4,41,0,0,0,4,0,0,8,0.000000,84,56,6.0
 56,1582025,Sigurd,Kvile,Kvile,,4,117,Fredrikstad,FFK,2,DEF,i,Kne - Ute resten av sesongen,30,0,0,0,0,0,0,0,1,0,0,0,0.000000,1,44,0.0
 57,2024528,Kennedy,Okpaleke,Okpaleke,,4,117,Fredrikstad,FFK,2,DEF,a,,6,0,0,0,0,0,0,0,0,0,0,0,0.000000,2,39,1.2
-58,3840,Simen,Rafn,Rafn,,4,117,Fredrikstad,FFK,2,DEF,a,,952,1,1,1,15,0,0,0,3,0,0,4,0.000000,38,40,6.1
-59,1767706,Henrik,Skogvold,Skogvold,,4,117,Fredrikstad,FFK,4,FWD,a,,2043,0,5,5,36,0,0,0,0,0,0,2,0.000000,67,67,6.8
+58,3840,Simen,Rafn,Rafn,,4,117,Fredrikstad,FFK,2,DEF,a,,964,1,1,1,15,0,0,0,3,0,0,4,0.000000,39,40,6.1
+59,1767706,Henrik,Skogvold,Skogvold,,4,117,Fredrikstad,FFK,4,FWD,a,,2073,0,6,5,37,0,0,0,1,0,0,2,0.000000,70,67,6.8
 60,1739530,Ole,Langbråten,Langbråten,,4,117,Fredrikstad,FFK,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,40,0.7
 61,1857559,Elias,Solberg,Solberg,,4,117,Fredrikstad,FFK,3,MID,u,Overgang til Ranheim,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,45,0.1
-62,1816099,Benjamin,Faraas,Faraas,,4,117,Fredrikstad,FFK,3,MID,a,,902,3,0,1,20,0,0,0,2,0,0,3,0.000000,45,60,0.2
+62,1816099,Benjamin,Faraas,Faraas,,4,117,Fredrikstad,FFK,3,MID,a,,947,3,0,1,20,0,0,0,2,0,0,3,0.000000,46,60,0.2
 63,2025293,Oskar,Øhlenschlæger,Øhlenschlæger,,4,117,Fredrikstad,FFK,3,MID,u,Overgang til Samsunspor,1287,3,2,3,18,0,0,0,2,0,0,9,0.000000,61,67,6.1
 64,2027187,Rocco,Shein,Shein,,4,117,Fredrikstad,FFK,3,MID,u,Overgang til Portsmouth,963,2,4,1,18,0,0,0,1,0,0,11,0.000000,55,57,1.8
-65,1542214,Sondre,Sørløkk,Sørløkk,,4,117,Fredrikstad,FFK,2,DEF,a,,1508,0,5,1,35,0,0,0,1,0,0,0,0.000000,42,52,6.5
+65,1542214,Sondre,Sørløkk,Sørløkk,,4,117,Fredrikstad,FFK,2,DEF,a,,1553,1,5,1,37,0,0,0,1,0,0,0,0.000000,48,52,6.5
 66,1633872,Ulrik,Fredriksen,Fredriksen,,4,117,Fredrikstad,FFK,2,DEF,a,,1814,1,1,3,33,0,0,0,1,0,0,1,0.000000,54,46,11.9
-67,294605,Johannes Andres,Hummelvoll-Nuñez,Nuñez,,4,117,Fredrikstad,FFK,4,FWD,a,,568,2,1,2,11,0,0,0,1,0,0,0,0.000000,28,78,5.2
+67,294605,Johannes Andres,Hummelvoll-Nuñez,Nuñez,,4,117,Fredrikstad,FFK,4,FWD,a,,627,2,1,2,12,0,0,0,1,0,0,0,0.000000,29,78,5.2
 68,122750,Øystein,Øvretveit,Øvretveit,,4,117,Fredrikstad,FFK,1,GK,u,Lagt opp,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,39,0.8
 69,1942048,Eirik Julius,Granaas,Granaas,,4,117,Fredrikstad,FFK,3,MID,u,Overgang til Porto,86,1,0,0,4,0,0,0,3,0,0,0,0.000000,10,48,0.1
-70,40513,Solomon,Owusu,S. Owusu,,4,117,Fredrikstad,FFK,2,DEF,a,,1088,2,0,3,25,0,0,0,1,0,0,1,0.000000,47,44,0.6
-71,1746097,Fanuel,Ghebreyohannes,Ghebreyohannes,,4,117,Fredrikstad,FFK,2,DEF,a,,1205,0,1,2,26,0,0,0,5,0,0,0,0.000000,30,48,0.1
+70,40513,Solomon,Owusu,S. Owusu,,4,117,Fredrikstad,FFK,2,DEF,a,,1165,2,0,3,27,0,0,0,1,0,0,1,0.000000,48,44,0.6
+71,1746097,Fanuel,Ghebreyohannes,Ghebreyohannes,,4,117,Fredrikstad,FFK,2,DEF,a,,1282,0,1,2,28,0,0,0,5,0,0,0,0.000000,31,48,0.1
 72,1793151,Salim,Laghzaoui,Laghzaoui,,4,117,Fredrikstad,FFK,3,MID,a,,903,0,1,1,16,0,0,0,0,0,0,0,0.000000,29,54,0.2
-73,1573731,Aleksander,Andresen,Andresen,,5,63,HamKam,HAM,2,DEF,a,,832,0,2,2,19,0,0,0,0,0,0,0,0.000000,28,48,0.2
-74,37957,Fredrik,Holmé,Holmé,,4,117,Fredrikstad,FFK,2,DEF,a,,2063,3,1,4,38,0,0,0,4,0,0,9,0.000000,76,45,2.3
-75,2056398,Samuel,Leach Holm,Leach Holm,,4,117,Fredrikstad,FFK,3,MID,a,,1662,3,3,2,33,0,0,0,2,0,0,3,0.000000,67,47,0.5
-76,1812638,Joachim,Nysveen,Nysveen,,4,117,Fredrikstad,FFK,2,DEF,a,,36,0,0,0,2,0,0,0,0,0,0,0,0.000000,2,43,0.0
-77,2060946,Max,Nilsson,Nilsson,,4,117,Fredrikstad,FFK,3,MID,a,,1506,3,1,4,29,0,0,0,5,0,0,5,0.000000,59,48,0.1
+73,1573731,Aleksander,Andresen,Andresen,,5,63,HamKam,HAM,2,DEF,a,,922,0,4,2,22,0,0,0,0,0,0,0,0.000000,35,48,0.2
+74,37957,Fredrik,Holmé,Holmé,,4,117,Fredrikstad,FFK,2,DEF,a,,2153,3,1,4,40,0,0,0,4,0,0,9,0.000000,77,45,2.3
+75,2056398,Samuel,Leach Holm,Leach Holm,,4,117,Fredrikstad,FFK,3,MID,a,,1752,3,3,2,35,0,0,0,3,0,0,3,0.000000,68,47,0.5
+76,1812638,Joachim,Nysveen,Nysveen,,4,117,Fredrikstad,FFK,2,DEF,a,,48,0,0,0,2,0,0,0,0,0,0,0,0.000000,3,43,0.0
+77,2060946,Max,Nilsson,Nilsson,,4,117,Fredrikstad,FFK,3,MID,a,,1596,3,1,4,31,0,0,0,6,0,0,5,0.000000,60,48,0.1
 78,1882015,Simon,Rusen,Rusen,,5,63,HamKam,HAM,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,40,0.3
 79,2017745,Anton,Ekeroth,Ekeroth,,5,63,HamKam,HAM,2,DEF,u,Overgang til Sigma Olomouc,1011,0,2,2,22,0,0,0,3,0,0,2,0.000000,28,54,3.3
-80,1798379,Viðar Ari,Jónsson,Jónsson,,5,63,HamKam,HAM,2,DEF,a,,1137,0,2,3,26,1,0,0,1,0,0,1,0.000000,34,48,0.5
-81,1926490,Luc,Mares,Mares,,5,63,HamKam,HAM,3,MID,a,,1662,1,0,3,37,1,0,0,3,0,0,5,0.000000,46,49,0.9
-82,1723336,Halvor,Rødølen Opsahl,Opsahl,,5,63,HamKam,HAM,2,DEF,a,,422,0,1,0,9,0,0,0,1,0,0,0,0.000000,14,44,0.1
+80,1798379,Viðar Ari,Jónsson,Jónsson,,5,63,HamKam,HAM,2,DEF,a,,1138,0,2,3,26,1,0,0,1,0,0,1,0.000000,35,48,0.5
+81,1926490,Luc,Mares,Mares,,5,63,HamKam,HAM,3,MID,s,Suspendert,1752,1,0,3,40,1,0,0,4,0,0,5,0.000000,47,49,0.9
+82,1723336,Halvor,Rødølen Opsahl,Opsahl,,5,63,HamKam,HAM,2,DEF,a,,493,0,1,0,11,0,0,0,1,0,0,0,0.000000,15,44,0.1
 83,1801700,Ola,Rye,Rye,,5,63,HamKam,HAM,2,DEF,u,På lån til Ullern,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,39,0.3
-84,47121,Fredrik,Sjølstad,Sjølstad,,5,63,HamKam,HAM,2,DEF,d,Smell - 50 % sjanse for å spille,1884,0,0,4,42,1,0,0,1,0,0,5,0.000000,51,44,0.5
-85,1556643,Snorre,Strand Nilsen,Strand Nilsen,,5,63,HamKam,HAM,2,DEF,a,,1184,1,3,2,30,0,0,0,2,0,0,0,0.000000,44,42,1.6
+84,47121,Fredrik,Sjølstad,Sjølstad,,5,63,HamKam,HAM,2,DEF,a,,1902,0,0,4,43,1,0,0,1,0,0,5,0.000000,52,44,0.5
+85,1556643,Snorre,Strand Nilsen,Strand Nilsen,,5,63,HamKam,HAM,2,DEF,a,,1274,2,3,2,33,0,0,0,2,0,0,0,0.000000,51,42,1.6
 86,1813104,Julian,Gonstad,Gonstad,,6,306,KFUM Oslo,KFUM,4,FWD,a,,457,1,1,0,11,0,0,0,0,0,0,0,0.000000,24,56,1.3
 87,1606911,Ilir,Kukleci,Kukleci,,5,63,HamKam,HAM,2,DEF,u,Overgang til KF Teuta,113,0,0,0,1,0,0,0,1,0,0,0,0.000000,7,44,0.1
-88,1757695,Marcus,Sandberg,Sandberg,,5,63,HamKam,HAM,1,GK,a,,2520,0,0,6,55,0,0,0,1,0,110,3,0.000000,87,50,4.1
+88,1757695,Marcus,Sandberg,Sandberg,,5,63,HamKam,HAM,1,GK,a,,2610,0,0,6,58,0,0,0,1,0,111,3,0.000000,88,50,4.1
 89,1893144,David,De Ornelas,De Ornelas,,5,63,HamKam,HAM,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,45,0.1
 90,1611046,Markus,Johnsgård,Johnsgård,,5,63,HamKam,HAM,3,MID,i,Kne - Ute resten av sesongen,873,2,1,1,22,0,0,0,2,0,0,0,0.000000,39,50,0.1
 91,1822858,William,Osnes-Ringen,Osnes-Ringen,,5,63,HamKam,HAM,3,MID,a,,439,0,0,0,10,0,0,0,1,0,0,0,0.000000,17,48,0.1
-92,1701180,Aksel,Potur,Potur,,5,63,HamKam,HAM,3,MID,a,,1960,4,6,5,37,0,0,0,3,0,0,13,0.000000,100,50,3.9
+92,1701180,Aksel,Potur,Potur,,5,63,HamKam,HAM,3,MID,a,,2050,5,6,5,40,0,0,0,3,0,0,13,0.000000,107,50,3.8
 93,1596168,Gard,Simenstad,Simenstad,,5,63,HamKam,HAM,3,MID,u,Overgang til Odd,147,0,0,0,7,0,0,0,1,0,0,0,0.000000,4,46,0.2
 94,2050551,Peter,Sunday,Sunday,,5,63,HamKam,HAM,2,DEF,u,Lån avsluttet,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,40,0.5
 95,3366022,Mats,Pedersen,Pedersen,,5,63,HamKam,HAM,3,MID,u,På lån til FF Jaro,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,45,0.0
@@ -98,114 +98,114 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 97,1842637,Ethan,Amundsen-Day,Amundsen-Day,,5,63,HamKam,HAM,2,DEF,a,,1966,1,0,4,46,0,0,0,2,0,0,3,0.000000,52,45,0.9
 98,1890258,Markus,Østerud,Østerud,,5,63,HamKam,HAM,4,FWD,a,,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,44,1.0
 99,1849325,Eron,Gojani,Gojani,,5,63,HamKam,HAM,3,MID,u,På lån til GIF Sundsvall,15,0,0,0,2,0,0,0,0,0,0,0,0.000000,1,49,0.0
-100,7544,Henrik,Udahl,Udahl,,5,63,HamKam,HAM,4,FWD,a,,1617,7,0,5,31,0,0,0,0,0,0,12,0.000000,80,50,15.2
+100,7544,Henrik,Udahl,Udahl,,5,63,HamKam,HAM,4,FWD,a,,1707,8,0,5,34,0,0,0,0,0,0,12,0.000000,86,50,15.1
 101,1930255,Noah,Alexandersson,Alexandersson,,5,63,HamKam,HAM,3,MID,u,På lån til Moss,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,50,0.0
-102,1756035,Martin,Gjone,Gjone,,5,63,HamKam,HAM,2,DEF,a,,2152,3,4,6,45,1,0,0,2,1,0,9,0.000000,88,48,5.6
+102,1756035,Martin,Gjone,Gjone,,5,63,HamKam,HAM,2,DEF,a,,2242,3,5,6,48,1,0,0,2,1,0,9,0.000000,92,48,5.6
 103,1970431,Ian,Hoffmann,Hoffmann,,5,63,HamKam,HAM,2,DEF,u,Lån avsluttet,599,0,0,2,14,0,0,0,2,0,0,0,0.000000,15,48,0.2
-104,1972335,Loris,Mettler,Mettler,,5,63,HamKam,HAM,3,MID,a,,796,3,3,1,15,0,0,0,0,0,0,0,0.000000,48,57,0.5
+104,1972335,Loris,Mettler,Mettler,,5,63,HamKam,HAM,3,MID,a,,823,3,3,1,16,0,0,0,0,0,0,0,0.000000,49,57,0.5
 105,1859886,Alan,Cole,Cole,,5,63,HamKam,HAM,4,FWD,a,,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,44,3.8
 106,1713289,Brage,Skaret,Skaret,,6,306,KFUM Oslo,KFUM,2,DEF,i,Ankel - Trolig ute resten av sesongen,1378,0,3,2,27,1,0,0,4,0,0,1,0.000000,33,43,0.0
 107,298848,Ayoub,Aleesami,Aleesami,,6,306,KFUM Oslo,KFUM,2,DEF,i,Lyske - Trolig ute resten av sesongen,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,45,0.2
 108,3106187,Mohammed Hopsdal,Abbas,Abbas,,6,306,KFUM Oslo,KFUM,2,DEF,u,Overgang til Eik Tønsberg,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,40,0.0
 109,72830,Fredrik,Berglie,Berglie,,6,306,KFUM Oslo,KFUM,2,DEF,i,Smell - Ute resten av sesongen,1475,1,0,3,27,0,0,0,1,1,0,11,0.000000,50,44,0.7
-110,1570586,David,Hickson,Hickson,,6,306,KFUM Oslo,KFUM,3,MID,a,,602,0,1,2,17,0,0,0,3,0,0,1,0.000000,22,52,0.8
-111,1654120,Jonas,Lange Hjorth,Hjorth,,6,306,KFUM Oslo,KFUM,2,DEF,d,Smell - 75 % sjanse for å spille,1636,0,6,3,33,0,0,0,2,0,0,3,0.000000,58,48,1.0
-112,1560546,Håkon,Hoseth,Hoseth,,6,306,KFUM Oslo,KFUM,2,DEF,a,,1954,5,3,6,41,1,0,0,2,0,0,10,0.000000,100,50,12.6
+110,1570586,David,Hickson,Hickson,,6,306,KFUM Oslo,KFUM,3,MID,a,,603,0,1,2,17,0,0,0,3,0,0,1,0.000000,23,52,0.8
+111,1654120,Jonas,Lange Hjorth,Hjorth,,6,306,KFUM Oslo,KFUM,2,DEF,a,,1726,1,6,3,34,0,0,0,2,0,0,6,0.000000,69,48,1.0
+112,1560546,Håkon,Hoseth,Hoseth,,6,306,KFUM Oslo,KFUM,2,DEF,a,,2044,5,3,6,42,1,0,0,2,0,0,11,0.000000,103,50,12.5
 113,44085,Amin,Nouri,Nouri,,6,306,KFUM Oslo,KFUM,2,DEF,d,Smell - 50 % sjanse for å spille,103,0,0,0,2,0,0,0,0,0,0,0,0.000000,8,39,10.2
 114,1690044,Momodou,Lion Njie,Lion Njie,,6,306,KFUM Oslo,KFUM,2,DEF,u,På lån til Moss,177,0,0,0,3,0,0,0,1,1,0,0,0.000000,1,39,1.3
-115,1616887,Emil,Ødegaard,Ødegaard,,6,306,KFUM Oslo,KFUM,1,GK,a,,1620,0,0,3,35,0,0,0,0,0,68,3,0.000000,52,46,2.0
+115,1616887,Emil,Ødegaard,Ødegaard,,6,306,KFUM Oslo,KFUM,1,GK,a,,1710,0,0,3,36,0,0,0,0,0,72,3,0.000000,55,46,2.0
 116,1637491,Teodor,Berg Haltvik,Haltvik,,6,306,KFUM Oslo,KFUM,3,MID,u,Overgang til Sønderjyske,536,4,0,3,9,0,0,0,0,0,0,3,0.000000,42,48,5.5
 117,191505,Simen,Hestnes,Hestnes,,6,306,KFUM Oslo,KFUM,3,MID,u,Overgang til Häcken,926,1,1,3,17,1,0,0,0,0,0,5,0.000000,35,58,2.2
-118,1704160,Bjørn Martin,Kristensen,Kristensen,,6,306,KFUM Oslo,KFUM,4,FWD,a,,1106,3,2,1,28,0,0,0,4,0,0,0,0.000000,50,50,2.8
+118,1704160,Bjørn Martin,Kristensen,Kristensen,,6,306,KFUM Oslo,KFUM,4,FWD,a,,1151,3,2,1,29,0,0,0,4,0,0,0,0.000000,51,50,2.8
 119,42914,Moussa,Njie,M. Njie,,6,306,KFUM Oslo,KFUM,3,MID,u,På lån til Moss,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,49,0.1
-120,191139,Robin,Rasch,Rasch,,6,306,KFUM Oslo,KFUM,3,MID,a,,1324,1,3,4,28,0,0,0,2,0,0,2,0.000000,53,48,0.3
+120,191139,Robin,Rasch,Rasch,,6,306,KFUM Oslo,KFUM,3,MID,a,,1410,1,4,4,29,0,0,0,2,0,0,4,0.000000,60,48,0.3
 121,1631352,Mansour,Sinyan,Sinyan,,6,306,KFUM Oslo,KFUM,3,MID,u,På lån til KI Klaksvik,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,45,0.0
-122,1708342,Daniel,Schneider,Schneider,,6,306,KFUM Oslo,KFUM,2,DEF,a,,2244,1,0,5,52,0,0,0,6,1,0,6,0.000000,51,44,0.7
-123,1588161,Bilal,Elmi Njie,Elmi Njie,,6,306,KFUM Oslo,KFUM,3,MID,d,Smell - 50 % sjanse for å spille,1481,9,3,4,27,0,0,0,2,0,0,12,0.000000,106,54,0.5
-124,1572189,Eirik,Saunes,Saunes,,6,306,KFUM Oslo,KFUM,2,DEF,d,Smell - 50 % sjanse for å spille,1756,0,0,4,34,0,0,1,3,0,0,3,0.000000,42,43,1.3
+122,1708342,Daniel,Schneider,Schneider,,6,306,KFUM Oslo,KFUM,2,DEF,a,,2334,1,0,5,53,0,0,0,7,1,0,6,0.000000,52,44,0.7
+123,1588161,Bilal,Elmi Njie,Elmi Njie,,6,306,KFUM Oslo,KFUM,3,MID,a,,1571,9,4,4,28,0,0,0,2,0,0,12,0.000000,111,54,0.5
+124,1572189,Eirik,Saunes,Saunes,,6,306,KFUM Oslo,KFUM,2,DEF,a,,1756,0,0,4,34,0,0,1,3,0,0,3,0.000000,42,43,1.3
 125,1787113,Mostafa,Najafzadeh,Najafzadeh,,6,306,KFUM Oslo,KFUM,3,MID,a,,2,0,0,0,0,0,0,0,0,0,0,0,0.000000,1,43,0.1
 126,1946555,Marko,Vuckovic,Vuckovic,,6,306,KFUM Oslo,KFUM,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,44,0.1
 127,1634666,Sander,Sjökvist,Sjökvist,,6,306,KFUM Oslo,KFUM,2,DEF,a,,1079,0,2,1,36,0,0,0,1,1,0,1,0.000000,23,47,2.0
-128,1658958,Rasmus,Eggen Vinge,Eggen Vinge,,6,306,KFUM Oslo,KFUM,3,MID,a,,1221,3,0,3,32,0,0,0,2,0,0,2,0.000000,53,52,1.0
-129,1605562,Martin,Tangen Vinjor,Vinjor,,6,306,KFUM Oslo,KFUM,3,MID,d,Smell - 50 % sjanse for å spille,1601,0,5,2,33,0,0,0,5,0,0,3,0.000000,53,55,0.2
+128,1658958,Rasmus,Eggen Vinge,Eggen Vinge,,6,306,KFUM Oslo,KFUM,3,MID,a,,1266,3,0,3,32,0,0,0,2,0,0,2,0.000000,54,52,1.0
+129,1605562,Martin,Tangen Vinjor,Vinjor,,6,306,KFUM Oslo,KFUM,3,MID,a,,1691,0,5,2,34,0,0,0,5,0,0,3,0.000000,55,55,0.2
 130,3561250,Magnus,Kiperberg Mehl,Mehl,,6,306,KFUM Oslo,KFUM,2,DEF,u,På lån til Tromsdalen,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,40,0.0
 131,2061274,Krzysztof,Bąkowski,Bąkowski,,6,306,KFUM Oslo,KFUM,1,GK,u,Lån avsluttet,180,0,0,1,3,0,0,0,0,0,6,0,0.000000,8,42,0.9
-132,1442250,Magnus,Wolff Eikrem,Eikrem,,6,306,KFUM Oslo,KFUM,4,FWD,d,Smell - 50 % sjanse for å spille,515,2,2,2,9,0,0,0,0,0,0,4,0.000000,35,67,4.0
-133,1562899,Magnus,Grødem,Grødem,,6,306,KFUM Oslo,KFUM,4,FWD,a,,932,5,1,1,21,0,0,0,3,0,0,3,0.000000,49,58,0.8
-134,1563720,Tore André,Hagbø Sørås,Sørås,,6,306,KFUM Oslo,KFUM,3,MID,d,Smell - 50 % sjanse for å spille,818,0,0,2,17,0,0,0,3,0,0,0,0.000000,19,43,1.1
-135,1756937,Skeide,Syver,Skeide,,7,785,Kristiansund,KBK,3,MID,a,,865,0,2,1,21,0,0,0,3,0,0,3,0.000000,33,43,0.2
+132,1442250,Magnus,Wolff Eikrem,Eikrem,,6,306,KFUM Oslo,KFUM,4,FWD,a,,515,2,2,2,9,0,0,0,0,0,0,4,0.000000,35,67,4.0
+133,1562899,Magnus,Grødem,Grødem,,6,306,KFUM Oslo,KFUM,4,FWD,a,,1009,6,1,2,21,0,0,0,3,0,0,3,0.000000,55,58,0.7
+134,1563720,Tore André,Hagbø Sørås,Sørås,,6,306,KFUM Oslo,KFUM,3,MID,a,,908,0,0,2,18,0,0,0,3,0,0,0,0.000000,21,43,1.1
+135,1756937,Skeide,Syver,Skeide,,7,785,Kristiansund,KBK,3,MID,s,Suspendert,935,1,2,2,21,0,0,0,4,0,0,4,0.000000,41,43,0.2
 136,1742353,Niklas,Ødegård,Ødegård,,9,3,Molde,MOL,3,MID,a,,1107,1,2,1,28,0,0,0,5,0,0,4,0.000000,42,49,0.1
 137,1744364,Isak,Aalberg,Aalberg,,7,785,Kristiansund,KBK,2,DEF,i,Lyske - Ute på ubestemt tid,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,40,0.2
-138,2028915,Frederik,Flex,Flex,,7,785,Kristiansund,KBK,2,DEF,a,,1200,0,0,1,28,1,0,0,4,0,0,0,0.000000,19,44,0.1
+138,2028915,Frederik,Flex,Flex,,7,785,Kristiansund,KBK,2,DEF,a,,1204,0,0,1,28,1,0,0,4,0,0,0,0.000000,20,44,0.1
 139,135222,Dan Peter,Ulvestad,Ulvestad,,7,785,Kristiansund,KBK,2,DEF,a,,2107,0,0,3,39,0,0,0,2,1,0,0,0.000000,41,44,1.2
-140,1686544,Max,Normann Williamsen,Williamsen,,7,785,Kristiansund,KBK,2,DEF,a,,799,0,0,1,26,0,0,0,1,0,0,0,0.000000,16,43,0.0
-141,1653564,Leander,Næss Alvheim,Næss Alvheim,,7,785,Kristiansund,KBK,4,FWD,a,,2090,13,1,4,44,0,0,1,5,0,0,14,0.000000,111,67,10.2
+140,1686544,Max,Normann Williamsen,Williamsen,,7,785,Kristiansund,KBK,2,DEF,a,,889,0,0,2,26,0,0,0,1,0,0,0,0.000000,22,43,0.0
+141,1653564,Leander,Næss Alvheim,Næss Alvheim,,7,785,Kristiansund,KBK,4,FWD,a,,2180,13,2,5,44,0,0,1,5,0,0,14,0.000000,116,67,10.3
 142,2017631,Mustapha,Isah Ubandoma,Mustapha,,7,785,Kristiansund,KBK,4,FWD,u,Overgang til RAAL La Louvière,913,1,1,4,14,0,0,0,3,0,0,2,0.000000,30,57,5.2
 143,1909901,Michael,Lansing,Lansing,,7,785,Kristiansund,KBK,1,GK,a,,990,0,0,1,27,0,2,0,1,0,50,3,0.000000,41,42,1.3
-144,1679797,Adrian,Sæther,Sæther,,7,785,Kristiansund,KBK,1,GK,a,,1530,0,0,3,28,0,1,0,1,0,66,3,0.000000,57,44,4.4
-145,1851013,Haakon,Haugen,Haugen,,7,785,Kristiansund,KBK,2,DEF,a,,600,1,0,1,11,0,0,0,1,0,0,0,0.000000,26,44,0.1
-146,1987501,Wilfred George,Igor,George,,7,785,Kristiansund,KBK,3,MID,a,,1939,1,2,2,40,0,0,0,6,0,0,3,0.000000,56,44,5.5
+144,1679797,Adrian,Sæther,Sæther,,7,785,Kristiansund,KBK,1,GK,a,,1620,0,0,4,28,0,1,0,1,0,71,3,0.000000,64,45,4.5
+145,1851013,Haakon,Haugen,Haugen,,7,785,Kristiansund,KBK,2,DEF,a,,604,1,0,1,11,0,0,0,1,0,0,0,0.000000,27,44,0.1
+146,1987501,Wilfred George,Igor,George,,7,785,Kristiansund,KBK,3,MID,a,,1958,1,2,2,40,0,0,0,6,0,0,3,0.000000,57,44,5.4
 147,1822682,Adrian,Kurd Rønning,Kurd Rønning,,7,785,Kristiansund,KBK,3,MID,a,,1057,1,4,2,21,0,0,0,3,0,0,2,0.000000,53,43,0.3
 148,2795755,Franklin,Daddys Boy Nyenetue,Daddys Boy,,7,785,Kristiansund,KBK,3,MID,u,Overgang til FC Dila Gori,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,50,0.1
-149,1807420,David,Tufekcic,Tufekcic,,7,785,Kristiansund,KBK,3,MID,a,,464,3,0,0,15,0,0,0,2,0,0,3,0.000000,28,54,0.1
-150,1761618,Sander,Kilen,Kilen,,9,3,Molde,MOL,3,MID,a,,1874,7,6,3,38,0,0,0,4,0,0,7,0.000000,107,61,5.6
+149,1807420,David,Tufekcic,Tufekcic,,7,785,Kristiansund,KBK,3,MID,a,,523,3,0,0,15,0,0,0,2,0,0,3,0.000000,29,54,0.1
+150,1761618,Sander,Kilen,Kilen,,9,3,Molde,MOL,3,MID,a,,1874,7,6,3,38,0,0,0,4,0,0,7,0.000000,107,61,5.5
 151,1820173,Sander,Rød,Rød,,7,785,Kristiansund,KBK,1,GK,u,På lån i Follo,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,40,0.4
 152,1884520,Herman,Sjåvik Opsahl,Sjåvik Opsahl,,7,785,Kristiansund,KBK,3,MID,u,På lån til Træff,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,45,0.0
 153,1797995,Anders,Børset,Børset,,7,785,Kristiansund,KBK,2,DEF,a,,54,0,0,0,2,0,0,0,1,0,0,0,0.000000,3,39,3.7
-154,2057984,Júlíus,Mar Júlíusson,Júlíusson,,7,785,Kristiansund,KBK,2,DEF,s,Suspendert - Tilbake 13. desember,1944,0,0,3,42,0,0,0,4,1,0,0,0.000000,38,45,0.1
-155,1554925,Heine,Bruseth,Bruseth,,7,785,Kristiansund,KBK,3,MID,a,,1973,0,3,6,37,0,0,0,6,0,0,6,0.000000,62,49,0.2
-156,1580004,Tobias,Svendsen,T. Svendsen,,7,785,Kristiansund,KBK,3,MID,a,,625,1,0,1,11,0,0,0,2,0,0,0,0.000000,29,48,0.1
-157,1575701,Jesper,Isaksen,Isaksen,,7,785,Kristiansund,KBK,3,MID,a,,1488,0,2,4,37,0,0,1,3,0,0,3,0.000000,48,50,0.0
+154,2057984,Júlíus,Mar Júlíusson,Júlíusson,,7,785,Kristiansund,KBK,2,DEF,a,,1944,0,0,3,42,0,0,0,4,1,0,0,0.000000,38,45,0.1
+155,1554925,Heine,Bruseth,Bruseth,,7,785,Kristiansund,KBK,3,MID,a,,2063,1,3,7,37,0,0,0,6,0,0,9,0.000000,73,49,0.2
+156,1580004,Tobias,Svendsen,T. Svendsen,,7,785,Kristiansund,KBK,3,MID,a,,655,1,0,1,11,0,0,0,2,0,0,0,0.000000,30,48,0.1
+157,1575701,Jesper,Isaksen,Isaksen,,7,785,Kristiansund,KBK,3,MID,a,,1573,1,2,5,37,0,0,1,3,0,0,5,0.000000,58,50,0.0
 158,1969144,Alexander,Munksgaard Nielsen,Munksgaard,,7,785,Kristiansund,KBK,2,DEF,u,Overgang til Sønderjyske,1314,0,2,2,25,0,0,0,0,0,0,1,0.000000,36,45,0.1
 159,2057499,Hrannar,Snær Magnusson,Magnusson,,7,785,Kristiansund,KBK,3,MID,u,Overgang til Knattspyrnufélagið Víkingur,155,0,0,0,5,0,0,0,1,0,0,0,0.000000,8,53,0.0
-160,2057365,Pontus,Dahlberg,Dahlberg,,8,177,Lillestrøm,LSK,1,GK,a,,2340,0,0,9,33,0,0,0,2,0,119,12,0.000000,116,51,23.5
+160,2057365,Pontus,Dahlberg,Dahlberg,,8,177,Lillestrøm,LSK,1,GK,a,,2430,0,0,9,37,0,0,0,2,0,122,12,0.000000,117,51,23.5
 161,203158,Stefan,Hagerup,Hagerup,,8,177,Lillestrøm,LSK,1,GK,a,,180,0,0,1,2,0,0,0,0,0,2,0,0.000000,7,39,1.6
-162,1671800,Sturla,Ottesen,Ottesen,,8,177,Lillestrøm,LSK,2,DEF,a,,1190,0,1,5,14,0,0,0,1,0,0,0,0.000000,49,42,1.4
-163,1618145,Lars,Ranger,Ranger,,8,177,Lillestrøm,LSK,2,DEF,a,,1935,2,2,6,28,0,0,0,2,0,0,8,0.000000,81,50,16.0
+162,1671800,Sturla,Ottesen,Ottesen,,8,177,Lillestrøm,LSK,2,DEF,a,,1246,0,1,5,16,0,0,0,1,0,0,0,0.000000,49,42,1.4
+163,1618145,Lars,Ranger,Ranger,,8,177,Lillestrøm,LSK,2,DEF,a,,1968,2,2,6,30,0,0,0,2,0,0,8,0.000000,81,50,15.9
 164,63069,Espen,Garnås,Garnås,,8,177,Lillestrøm,LSK,2,DEF,i,Kne - Ute resten av sesongen,288,0,0,0,8,0,0,0,0,1,0,0,0.000000,4,43,0.6
-165,1579725,Sander,Moen Foss,Moen Foss,,8,177,Lillestrøm,LSK,2,DEF,a,,1311,1,0,7,11,0,0,0,1,0,0,3,0.000000,65,44,3.4
+165,1579725,Sander,Moen Foss,Moen Foss,,8,177,Lillestrøm,LSK,2,DEF,a,,1401,1,0,7,15,0,0,0,1,0,0,3,0.000000,65,44,3.4
 166,214957,Ruben,Gabrielsen,Gabrielsen,,8,177,Lillestrøm,LSK,2,DEF,a,,1892,3,0,6,29,0,0,0,2,0,0,6,0.000000,77,48,4.7
 167,1713399,Lucas,Svenningsen,Svenningsen,,8,177,Lillestrøm,LSK,2,DEF,u,På lån til Skeid,1,0,0,0,0,0,0,0,0,0,0,0,0.000000,1,39,0.3
 168,1988551,Frederik,Elkær,Elkær,,8,177,Lillestrøm,LSK,2,DEF,a,,1282,1,4,5,21,0,0,0,3,0,0,1,0.000000,61,55,0.6
 169,1970930,Uba,Charles Nwokoma,Uba Charles,,1,15,Aalesund,AaFK,2,DEF,a,,2162,2,5,0,57,0,0,0,1,0,0,9,0.000000,63,46,1.8
-170,325192,Ylldren,Ibrahimaj,Ibrahimaj,,8,177,Lillestrøm,LSK,3,MID,a,,1987,0,2,9,26,0,0,0,8,0,0,5,0.000000,60,52,1.5
+170,325192,Ylldren,Ibrahimaj,Ibrahimaj,,8,177,Lillestrøm,LSK,3,MID,a,,2008,0,2,9,28,0,0,0,8,0,0,5,0.000000,61,52,1.5
 171,1661628,Markus,Karlsbakk,Karlsbakk,,8,177,Lillestrøm,LSK,3,MID,u,Overgang til Arca Çorum FK,1172,4,1,4,15,1,0,0,2,0,0,7,0.000000,58,70,10.3
-172,1540744,Eric,Kitolano,E. Kitolano,,8,177,Lillestrøm,LSK,3,MID,a,,976,2,0,3,12,0,0,0,0,0,0,0,0.000000,38,68,4.3
+172,1540744,Eric,Kitolano,E. Kitolano,,8,177,Lillestrøm,LSK,3,MID,a,,980,2,0,3,12,0,0,0,0,0,0,0,0.000000,39,68,4.3
 173,1580759,Kevin,Krygård,Krygård,,8,177,Lillestrøm,LSK,3,MID,a,,379,0,0,0,7,0,0,0,1,0,0,0,0.000000,13,45,0.2
 174,1838206,Harald,Woxen,Woxen,,8,177,Lillestrøm,LSK,3,MID,u,På lån til Sogndal,241,0,0,0,5,0,0,0,2,1,0,0,0.000000,7,53,0.1
-175,2050511,Linus,Alperud,Alperud,,8,177,Lillestrøm,LSK,3,MID,a,,317,1,0,0,5,0,0,0,0,0,0,0,0.000000,17,54,0.0
+175,2050511,Linus,Alperud,Alperud,,8,177,Lillestrøm,LSK,3,MID,a,,338,1,0,0,7,0,0,0,0,0,0,0,0.000000,18,54,0.0
 176,2033039,Salieu,Drammeh,Drammeh,,8,177,Lillestrøm,LSK,3,MID,u,Overgang til Standard Liège,978,2,2,6,10,0,0,0,0,0,0,4,0.000000,49,62,3.1
 177,2003104,Efe,Lucky,Lucky,,8,177,Lillestrøm,LSK,3,MID,u,Kontrakt terminert,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,49,0.0
 178,1872936,Angelos,Chaminta,Chaminta,,8,177,Lillestrøm,LSK,3,MID,u,Lån til Kongsvinger,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,43,0.1
-179,2004897,Felix,Va,Va,,8,177,Lillestrøm,LSK,3,MID,a,,2246,8,6,9,32,0,0,0,4,0,0,23,0.000000,139,65,16.9
-180,1793725,Gustav,Nyheim,Nyheim,,8,177,Lillestrøm,LSK,3,MID,a,,1835,5,5,7,26,0,0,0,7,0,0,16,0.000000,102,53,2.4
-181,2057438,Camil,Jebara,Jebara,,8,177,Lillestrøm,LSK,3,MID,a,,483,1,1,1,6,0,0,0,1,0,0,0,0.000000,26,57,0.1
+179,2004897,Felix,Va,Va,,8,177,Lillestrøm,LSK,3,MID,d,Smell - 50 % sjanse for å spille,2246,8,6,9,32,0,0,0,4,0,0,23,0.000000,139,65,16.7
+180,1793725,Gustav,Nyheim,Nyheim,,8,177,Lillestrøm,LSK,3,MID,a,,1925,5,5,7,30,0,0,0,7,0,0,16,0.000000,104,53,2.4
+181,2057438,Camil,Jebara,Jebara,,8,177,Lillestrøm,LSK,3,MID,a,,539,1,1,1,8,0,0,0,2,0,0,0,0.000000,26,57,0.1
 182,2033036,Kparobo,Arierhi,Arierhi,,8,177,Lillestrøm,LSK,4,FWD,u,På lån til Sogndal,244,1,0,1,4,0,0,0,0,0,0,0,0.000000,17,58,0.4
-183,47482,Thomas,Lehne Olsen,Lehne Olsen,,8,177,Lillestrøm,LSK,4,FWD,a,,1437,7,3,8,21,0,0,1,0,0,0,7,0.000000,80,79,22.5
+183,47482,Thomas,Lehne Olsen,Lehne Olsen,,8,177,Lillestrøm,LSK,4,FWD,a,,1522,7,3,8,25,0,0,1,0,0,0,7,0.000000,82,79,22.5
 184,1896361,Markus,Wæhler,Wæhler,,8,177,Lillestrøm,LSK,4,FWD,u,Lån til Strømmen,6,0,0,0,0,0,0,0,0,0,0,0,0.000000,1,54,0.1
-185,1621340,Yaw,Paintsil,Paintsil,,8,177,Lillestrøm,LSK,2,DEF,a,,1030,0,3,4,16,0,0,0,1,0,0,0,0.000000,51,48,0.5
+185,1621340,Yaw,Paintsil,Paintsil,,8,177,Lillestrøm,LSK,2,DEF,a,,1120,0,3,4,20,0,0,0,1,0,0,0,0.000000,51,48,0.5
 186,1537559,Isak,Helstad Amundsen,Amundsen,,4,117,Fredrikstad,FFK,2,DEF,d,Smell - 50 % sjanse for å spille,1162,0,1,3,22,0,0,0,2,1,0,2,0.000000,36,43,0.6
 187,302884,Eirik,Haugan,Haugan,,9,3,Molde,MOL,2,DEF,i,Smell - Ute på ubestemt tid,800,0,0,0,23,0,0,0,2,0,0,0,0.000000,16,42,2.5
 188,49607,Martin,Linnes,Linnes,,9,3,Molde,MOL,2,DEF,i,Smell - Ute på ubestemt tid,1304,1,5,1,27,0,0,0,3,0,0,2,0.000000,51,54,0.6
-189,1577144,Casper,Øyvann,Øyvann,,14,2,Tromsø,TIL,2,DEF,a,,485,0,0,0,14,0,0,0,0,0,0,2,0.000000,10,43,0.2
+189,1577144,Casper,Øyvann,Øyvann,,14,2,Tromsø,TIL,2,DEF,a,,564,0,0,1,14,0,0,0,0,0,0,2,0.000000,16,43,0.2
 190,1589895,Halldor,Stenevik,Stenevik,,9,3,Molde,MOL,2,DEF,a,,1269,0,2,3,23,0,0,0,3,0,0,0,0.000000,35,49,2.8
-191,23114,Fredrik,Gulbrandsen,Gulbrandsen,,8,177,Lillestrøm,LSK,4,FWD,i,Lyske - Forventet tilbake 13. desember,1095,7,2,4,9,0,0,0,5,0,0,3,0.000000,65,73,5.2
+191,23114,Fredrik,Gulbrandsen,Gulbrandsen,,8,177,Lillestrøm,LSK,4,FWD,d,Lyske - 25 % sjanse for å spille,1095,7,2,4,9,0,0,0,5,0,0,3,0.000000,65,73,5.2
 192,1996832,Albert,Posiadała,Posiadała,,9,3,Molde,MOL,1,GK,i,Smell - Ute på ubestemt tid,1817,0,1,3,31,1,1,0,2,0,55,2,0.000000,59,45,2.6
-193,1601181,Emil,Varhaugvik Breivik,Breivik,,9,3,Molde,MOL,3,MID,s,Suspendert,2443,10,10,5,46,0,0,0,4,0,0,22,0.000000,158,77,40.6
+193,1601181,Emil,Varhaugvik Breivik,Breivik,,9,3,Molde,MOL,3,MID,s,Suspendert,2443,10,10,5,46,0,0,0,4,0,0,22,0.000000,158,76,39.9
 194,2025801,Daniel,Daga,Daga,,9,3,Molde,MOL,3,MID,a,,1166,3,1,1,29,0,0,0,3,0,0,6,0.000000,50,48,0.1
-195,46688,Kristian,Eriksen,Eriksen,,3,298,Brann,BRA,3,MID,a,,1594,6,7,4,31,0,0,0,4,0,0,4,0.000000,96,76,3.4
+195,46688,Kristian,Eriksen,Eriksen,,3,298,Brann,BRA,3,MID,a,,1621,6,7,4,31,0,0,0,4,0,0,4,0.000000,97,76,3.4
 196,1854810,Sondre,Granaas,Granaas,,9,3,Molde,MOL,3,MID,a,,1844,4,7,2,40,0,0,0,5,0,0,9,0.000000,93,48,1.5
 197,133035,Eirik,Hestad,Hestad,,9,3,Molde,MOL,3,MID,i,Smell - Ute på ubestemt tid,1225,8,3,4,20,0,0,0,7,0,0,5,0.000000,82,59,1.4
 198,207598,Mats,Møller Dæhli,Møller Dæhli,,9,3,Molde,MOL,3,MID,a,,1115,0,5,2,22,0,0,0,1,0,0,3,0.000000,48,50,0.3
 199,2036537,Samukelo,Kabini,Kabini,,9,3,Molde,MOL,2,DEF,a,,1528,1,4,4,33,0,0,0,2,2,0,5,0.000000,55,55,3.3
 200,2037485,Caleb,Zady Sery,Zady Sery,,9,3,Molde,MOL,3,MID,a,,1133,3,4,1,26,0,0,0,1,0,0,2,0.000000,62,68,2.2
 201,312566,Birk,Risa,Risa,,9,3,Molde,MOL,2,DEF,a,,1853,0,1,3,39,0,0,0,2,0,0,3,0.000000,48,50,0.9
-202,1803312,Oskar,Spiten-Nysæter,Spiten,,9,3,Molde,MOL,3,MID,a,,969,7,3,2,24,0,0,0,3,0,0,8,0.000000,81,79,0.6
+202,1803312,Oskar,Spiten-Nysæter,Spiten,,9,3,Molde,MOL,3,MID,a,,969,7,3,2,24,0,0,0,3,0,0,8,0.000000,81,79,0.7
 203,2051892,Jacob,Steen Christensen,Christensen,,9,3,Molde,MOL,3,MID,u,På lån til Sönderjyske,481,0,0,1,7,0,0,0,0,0,0,0,0.000000,15,50,0.1
 204,1688244,Peder,Hoel Lervik,Lervik,,9,3,Molde,MOL,1,GK,a,,180,0,0,0,7,0,0,0,0,0,1,0,0.000000,1,45,0.1
 205,2058352,Mads,Kikkenborg,Kikkenborg,,9,3,Molde,MOL,1,GK,i,Akilles - Ute resten av sesongen,342,0,1,1,6,0,0,0,0,0,7,0,0.000000,14,47,0.8
 206,2058741,Viktor,Bender,Bender,,9,3,Molde,MOL,3,MID,a,,207,0,1,0,6,0,0,0,1,0,0,0,0.000000,15,46,0.1
-207,1847799,Blerton,Isufi,Isufi,,5,63,HamKam,HAM,3,MID,s,Suspendert - Tilbake 13. desember,460,1,1,1,6,0,0,0,4,0,0,0,0.000000,22,48,0.0
+207,1847799,Blerton,Isufi,Isufi,,5,63,HamKam,HAM,3,MID,a,,460,1,1,1,6,0,0,0,4,0,0,0,0.000000,22,48,0.0
 208,1703335,Sivert,Sira Hansen,Sira Hansen,,9,3,Molde,MOL,2,DEF,a,,1735,0,2,3,35,0,0,0,3,0,0,7,0.000000,48,49,3.1
 209,1597807,Fredrik,Kristensen Dahl,Dahl,,9,3,Molde,MOL,2,DEF,i,Smell,696,0,0,0,16,0,0,0,1,0,0,0,0.000000,10,49,0.1
 210,1688818,Mikkel,Konradsen Ceïde,M. Ceïde,,10,145,Rosenborg,RBK,2,DEF,a,,1870,0,0,8,26,0,0,0,2,0,0,5,0.000000,68,47,9.1
@@ -219,122 +219,122 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 218,1886317,Dino,Islamovic,Islamovic,,10,145,Rosenborg,RBK,4,FWD,a,,552,2,0,0,11,0,0,1,1,0,0,2,0.000000,24,80,10.1
 219,1654109,Rasmus,Semundseth Sandberg,Semundseth,,10,145,Rosenborg,RBK,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,43,0.3
 220,67078,Iver,Fossum,Fossum,,10,145,Rosenborg,RBK,3,MID,a,,886,3,4,4,12,0,0,0,0,0,0,0,0.000000,58,47,1.6
-221,1688819,Emil,Konradsen Ceïde,E. Ceïde,,10,145,Rosenborg,RBK,3,MID,a,,2439,7,14,12,30,0,0,0,2,0,0,21,0.000000,165,85,25.2
+221,1688819,Emil,Konradsen Ceïde,E. Ceïde,,10,145,Rosenborg,RBK,3,MID,a,,2439,7,14,12,30,0,0,0,2,0,0,21,0.000000,165,85,25.3
 222,1840518,Jesper,Reitan-Sunde,Reitan-Sunde,,10,145,Rosenborg,RBK,3,MID,a,,220,0,1,0,6,0,0,0,2,0,0,0,0.000000,15,49,0.0
 223,2017709,Noah,Sahsah,Sahsah,,10,145,Rosenborg,RBK,3,MID,a,,1159,7,3,6,16,0,0,0,1,0,0,4,0.000000,87,58,1.5
-224,200083,Ole,Selnæs,Selnæs,,10,145,Rosenborg,RBK,3,MID,s,Suspendert,1952,2,8,7,26,1,0,0,4,1,0,11,0.000000,88,49,1.4
+224,200083,Ole,Selnæs,Selnæs,,10,145,Rosenborg,RBK,3,MID,s,Suspendert,1952,2,8,7,26,1,0,0,4,1,0,11,0.000000,88,49,1.3
 225,1962696,Santeri,Väänänen,Väänänen,,10,145,Rosenborg,RBK,3,MID,u,Overgang til Karlsruher,447,0,0,1,8,0,0,0,0,0,0,0,0.000000,13,49,0.0
 226,1849238,Elias,Slørdal,Slørdal,,10,145,Rosenborg,RBK,3,MID,i,Fot - Ute resten av sesongen,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,44,0.0
 227,1862911,Isak,Holmen,Holmen,,10,145,Rosenborg,RBK,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,42,0.1
-228,320444,Aslak,Fonn Witry,Witry,,10,145,Rosenborg,RBK,2,DEF,a,,1597,3,2,5,27,0,0,0,5,0,0,4,0.000000,72,55,3.6
+228,320444,Aslak,Fonn Witry,Witry,,10,145,Rosenborg,RBK,2,DEF,a,,1597,3,2,5,27,0,0,0,5,0,0,4,0.000000,72,55,3.7
 229,2050711,Dávid,Duris,Duris,,10,145,Rosenborg,RBK,3,MID,a,,806,1,0,4,11,0,0,0,3,0,0,1,0.000000,34,68,1.3
 230,1761642,Simen,Bolkan Nordli,Bolkan Nordli,,10,145,Rosenborg,RBK,3,MID,a,,776,4,0,3,14,0,0,0,2,0,0,3,0.000000,47,69,0.3
 231,1941598,Aleksander,Borgersen,Borgersen,,10,145,Rosenborg,RBK,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,48,0.0
-232,1866330,Leopold,Wahlstedt,Wahlstedt,,10,145,Rosenborg,RBK,1,GK,a,,2610,0,0,10,38,0,0,0,3,0,92,1,0.000000,105,53,6.0
+232,1866330,Leopold,Wahlstedt,Wahlstedt,,10,145,Rosenborg,RBK,1,GK,a,,2610,0,0,10,38,0,0,0,3,0,92,1,0.000000,105,53,6.1
 233,1808349,Haakon,Ingdal Sørum,Sørum,,10,145,Rosenborg,RBK,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,38,0.7
-234,1815091,Håkon,Røsten,Røsten,,6,306,KFUM Oslo,KFUM,2,DEF,a,,1450,0,0,2,37,0,0,0,1,0,0,3,0.000000,30,43,0.2
+234,1815091,Håkon,Røsten,Røsten,,6,306,KFUM Oslo,KFUM,2,DEF,a,,1540,0,0,2,38,0,0,0,1,0,0,3,0.000000,32,43,0.2
 235,163662,Jonas,Svensson,Svensson,,10,145,Rosenborg,RBK,2,DEF,a,,1215,2,4,6,9,0,0,0,4,0,0,3,0.000000,77,52,5.7
-236,2060192,Mads,Bomholt,Bomholt,,10,145,Rosenborg,RBK,3,MID,a,,2399,3,9,10,33,0,0,0,4,0,0,19,0.000000,122,66,3.1
+236,2060192,Mads,Bomholt,Bomholt,,10,145,Rosenborg,RBK,3,MID,a,,2399,3,9,10,33,0,0,0,4,0,0,19,0.000000,122,67,3.2
 237,2060228,Amin,Chiakha,Chiakha,,10,145,Rosenborg,RBK,3,MID,a,,2390,21,5,9,35,0,0,0,5,0,0,26,0.000000,205,83,38.3
 238,1725695,Johan,Bakke,Bakke,,10,145,Rosenborg,RBK,3,MID,i,Smell - Ute resten av sesongen,276,0,0,0,8,0,0,0,0,0,0,0,0.000000,10,56,0.1
 239,1661511,Jacob,Hanstad,Hanstad,,11,195,Sandefjord,SAN,3,MID,u,Overgang til Stabæk,57,0,0,0,0,0,0,0,1,0,0,0,0.000000,1,54,0.0
-240,1536092,Stian,Kristiansen,Kristiansen,,8,177,Lillestrøm,LSK,2,DEF,a,,1176,1,0,3,23,0,0,0,1,0,0,7,0.000000,47,42,8.9
+240,1536092,Stian,Kristiansen,Kristiansen,,8,177,Lillestrøm,LSK,2,DEF,a,,1266,1,0,3,27,0,0,0,2,0,0,7,0.000000,46,42,8.9
 241,1792894,Filip,Loftesnes-Bjune,Loftesnes-Bjune,,11,195,Sandefjord,SAN,2,DEF,i,Lår - Ute på ubestemt tid,34,0,0,0,0,0,0,0,0,0,0,0,0.000000,3,44,0.0
-242,1658867,Fredrik,Carson Pedersen,Carson,,11,195,Sandefjord,SAN,2,DEF,a,,2341,0,0,6,40,0,0,0,3,0,0,1,0.000000,63,45,0.7
+242,1658867,Fredrik,Carson Pedersen,Carson,,11,195,Sandefjord,SAN,2,DEF,a,,2392,1,0,6,41,0,0,0,3,0,0,1,0.000000,70,45,0.7
 243,2031636,Zinedin,Smajlović,Smajlović,,11,195,Sandefjord,SAN,2,DEF,u,Overgang til Olympiakos,896,0,1,4,12,0,0,0,0,1,0,9,0.000000,41,52,4.4
-244,1727187,Vetle,Walle Egeli,Walle Egeli,,11,195,Sandefjord,SAN,2,DEF,a,,2118,3,3,6,36,0,0,0,2,0,0,2,0.000000,89,50,7.6
+244,1727187,Vetle,Walle Egeli,Walle Egeli,,11,195,Sandefjord,SAN,2,DEF,a,,2208,3,4,6,39,0,0,0,2,0,0,2,0.000000,93,50,7.6
 245,1735316,Alf Lukas,Grønneberg,Grønneberg,,11,195,Sandefjord,SAN,1,GK,a,,59,0,0,0,0,0,0,0,0,0,3,0,0.000000,2,39,1.9
-246,1866009,Elias,Hadaya,Hadaya,,11,195,Sandefjord,SAN,1,GK,a,,2460,0,0,6,43,0,0,0,3,0,98,6,0.000000,93,51,3.4
-247,1646531,Jacob,Maslø Dunsby,Dunsby,,11,195,Sandefjord,SAN,3,MID,a,,1588,3,3,3,31,0,0,0,5,0,0,3,0.000000,64,73,1.9
+246,1866009,Elias,Hadaya,Hadaya,,11,195,Sandefjord,SAN,1,GK,a,,2550,0,0,6,46,0,0,0,3,0,105,6,0.000000,96,51,3.5
+247,1646531,Jacob,Maslø Dunsby,Dunsby,,11,195,Sandefjord,SAN,3,MID,a,,1678,3,3,3,34,0,0,0,5,0,0,3,0.000000,66,73,1.9
 248,2029331,Robin,Dzabic,Dzabic,,11,195,Sandefjord,SAN,3,MID,u,På lån til Degerfors,93,0,0,0,1,0,0,0,0,0,0,0,0.000000,9,53,0.0
 249,1718708,Sebastian,Holm Mathisen,Holm Mathisen,,11,195,Sandefjord,SAN,4,FWD,a,,666,2,0,0,12,0,0,0,1,0,0,0,0.000000,35,50,0.7
 250,1626586,Marcus,Melchior,Melchior,,11,195,Sandefjord,SAN,3,MID,i,Kne - Ute resten av sesongen,707,0,0,2,11,0,0,0,2,0,0,3,0.000000,22,53,0.1
-251,2031639,Evangelos,Patoulidis,Patoulidis,,11,195,Sandefjord,SAN,3,MID,a,,1880,8,6,6,34,0,0,0,3,0,0,8,0.000000,119,72,7.2
-252,1622993,Sander,Risan Mørk,Risan Mørk,,11,195,Sandefjord,SAN,3,MID,a,,2359,2,1,6,38,0,0,0,1,0,0,10,0.000000,82,43,4.7
-253,1858367,Bendik,Slotfeldt Berntsen,Berntsen,,11,195,Sandefjord,SAN,3,MID,a,,889,3,1,2,10,0,0,0,5,0,0,5,0.000000,50,58,0.1
-254,1790155,Edvard,Sundbø Pettersen,Sundbø Pettersen,,11,195,Sandefjord,SAN,3,MID,a,,1735,2,3,4,28,0,0,0,4,0,0,0,0.000000,61,54,0.1
-255,1779857,Håkon,Krogelien,Krogelien,,11,195,Sandefjord,SAN,2,DEF,a,,396,0,0,1,7,0,0,0,0,0,0,0,0.000000,16,39,2.4
-256,2056085,Jakob,Vester,Vester,,11,195,Sandefjord,SAN,3,MID,a,,793,1,0,0,18,0,0,0,2,2,0,0,0.000000,22,57,0.2
+251,2031639,Evangelos,Patoulidis,Patoulidis,,11,195,Sandefjord,SAN,3,MID,a,,1947,8,7,6,37,0,0,0,3,0,0,8,0.000000,124,72,7.2
+252,1622993,Sander,Risan Mørk,Risan Mørk,,11,195,Sandefjord,SAN,3,MID,a,,2449,2,1,6,41,0,0,0,1,0,0,10,0.000000,84,43,4.7
+253,1858367,Bendik,Slotfeldt Berntsen,Berntsen,,11,195,Sandefjord,SAN,3,MID,a,,911,3,1,2,10,0,0,0,5,0,0,5,0.000000,51,58,0.1
+254,1790155,Edvard,Sundbø Pettersen,Sundbø Pettersen,,11,195,Sandefjord,SAN,3,MID,a,,1825,2,3,4,31,0,0,0,5,0,0,0,0.000000,62,54,0.1
+255,1779857,Håkon,Krogelien,Krogelien,,11,195,Sandefjord,SAN,2,DEF,a,,481,0,0,1,10,0,0,0,0,0,0,0,0.000000,17,40,2.5
+256,2056085,Jakob,Vester,Vester,,11,195,Sandefjord,SAN,3,MID,a,,815,2,0,0,18,0,0,0,2,2,0,0,0.000000,28,57,0.2
 257,1858377,Jakob,Swift,Swift,,11,195,Sandefjord,SAN,3,MID,a,,1,0,0,0,0,0,0,0,0,0,0,0,0.000000,1,42,0.3
-258,2018028,Nikolaj,Duus Möller,Möller,,11,195,Sandefjord,SAN,4,FWD,a,,1050,3,0,5,13,0,0,1,3,0,0,0,0.000000,35,57,2.9
-259,2060648,Xander,Lambrix,Lambrix,,11,195,Sandefjord,SAN,2,DEF,i,Kne - Ute på ubestemt tid,2054,0,1,6,28,0,0,0,4,0,0,11,0.000000,72,43,2.1
-260,1468007,Sondre,Sørli,Sørli,,12,797,Sarpsborg 08,S08,3,MID,a,,2357,6,7,5,42,0,0,0,2,0,0,6,0.000000,115,65,4.8
+258,2018028,Nikolaj,Duus Möller,Möller,,11,195,Sandefjord,SAN,4,FWD,a,,1072,3,0,5,13,0,0,1,3,0,0,0,0.000000,36,57,2.9
+259,2060648,Xander,Lambrix,Lambrix,,11,195,Sandefjord,SAN,2,DEF,i,Kne - Ute på ubestemt tid,2054,0,1,6,28,0,0,0,4,0,0,11,0.000000,72,42,2.1
+260,1468007,Sondre,Sørli,Sørli,,12,797,Sarpsborg 08,S08,3,MID,a,,2447,7,8,5,44,0,0,0,3,0,0,6,0.000000,124,65,4.8
 261,306540,Håvar,Jenssen,Jenssen,,6,306,KFUM Oslo,KFUM,1,GK,a,,720,0,0,1,18,0,0,0,0,0,26,0,0.000000,18,38,15.0
-262,1697435,Sander,Christiansen,Christiansen,,12,797,Sarpsborg 08,S08,3,MID,s,Suspendert - Tilbake 13. desember,1996,1,3,4,39,0,0,0,4,0,0,4,0.000000,66,43,0.8
-263,1696649,Anders,Hiim,Hiim,,12,797,Sarpsborg 08,S08,2,DEF,a,,2281,2,1,5,37,0,0,0,2,0,0,2,0.000000,75,45,3.3
+262,1697435,Sander,Christiansen,Christiansen,,12,797,Sarpsborg 08,S08,3,MID,a,,1996,1,3,4,39,0,0,0,4,0,0,4,0.000000,66,43,0.8
+263,1696649,Anders,Hiim,Hiim,,12,797,Sarpsborg 08,S08,2,DEF,a,,2371,2,1,5,39,0,0,0,2,0,0,2,0.000000,76,45,3.3
 264,2017593,Menno,Koch,Koch,,12,797,Sarpsborg 08,S08,2,DEF,u,Kontrakt utløpt,471,0,0,0,9,0,0,0,2,0,0,0,0.000000,10,42,1.4
 265,207938,Magnar,Ødegård,Ødegård,,12,797,Sarpsborg 08,S08,2,DEF,u,Lagt opp,340,0,0,3,2,0,0,0,1,0,0,0,0.000000,23,44,0.2
-266,1634211,Peter,Reinhardsen,Reinhardsen,,12,797,Sarpsborg 08,S08,2,DEF,a,,527,0,0,0,15,0,0,0,1,0,0,0,0.000000,8,50,0.1
+266,1634211,Peter,Reinhardsen,Reinhardsen,,12,797,Sarpsborg 08,S08,2,DEF,a,,617,0,0,0,17,0,0,0,1,0,0,0,0.000000,9,50,0.1
 267,1739749,Nikolai,Skuseth,Skuseth,,12,797,Sarpsborg 08,S08,2,DEF,u,På lån til Degerfors,15,0,0,0,1,0,0,0,0,0,0,0,0.000000,5,44,0.1
-268,1556954,Eirik,Wichne,Wichne,,12,797,Sarpsborg 08,S08,2,DEF,a,,802,1,0,0,18,0,0,0,2,0,0,2,0.000000,28,48,0.5
+268,1556954,Eirik,Wichne,Wichne,,12,797,Sarpsborg 08,S08,2,DEF,a,,823,1,0,0,18,0,0,0,2,0,0,2,0.000000,29,48,0.5
 269,214441,Jo Inge,Berget,Berget,,12,797,Sarpsborg 08,S08,3,MID,u,Kontrakt avsluttet,163,0,0,0,2,0,0,0,1,0,0,0,0.000000,7,65,0.8
-270,1728468,Daniel,Karlsbakk,Karlsbakk,,12,797,Sarpsborg 08,S08,4,FWD,a,,2356,7,1,6,37,0,0,1,5,0,0,0,0.000000,78,87,13.6
+270,1728468,Daniel,Karlsbakk,Karlsbakk,,12,797,Sarpsborg 08,S08,4,FWD,a,,2446,9,1,6,39,0,0,1,5,0,0,3,0.000000,91,87,13.7
 271,1534993,Alagie,Sanyang,Sanyang,,12,797,Sarpsborg 08,S08,3,MID,u,Overgang til Stabæk,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,50,0.0
 272,1997548,Mamour,Ndiaye,Ndiaye,,12,797,Sarpsborg 08,S08,1,GK,u,Overgang til St. Etienne,900,0,0,1,12,0,1,0,3,1,34,3,0.000000,33,49,3.8
-273,1568480,Leander,Øy,Øy,,12,797,Sarpsborg 08,S08,1,GK,a,,1350,0,0,4,27,0,0,0,0,0,51,7,0.000000,54,43,6.0
+273,1568480,Leander,Øy,Øy,,12,797,Sarpsborg 08,S08,1,GK,a,,1440,0,0,4,29,0,0,0,0,0,52,7,0.000000,55,43,5.9
 274,2017629,Frederik,Carstensen,Carstensen,,12,797,Sarpsborg 08,S08,3,MID,i,Smell - Ute resten av sesongen,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,59,0.0
 275,3396249,Martin,Håheim-Elveseter,Elveseter,,12,797,Sarpsborg 08,S08,3,MID,u,Utlån til Hødd,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,50,0.0
-276,1743719,Victor,Halvorsen,Halvorsen,,12,797,Sarpsborg 08,S08,3,MID,a,,1676,4,2,5,26,0,0,0,0,0,0,4,0.000000,78,51,0.6
+276,1743719,Victor,Halvorsen,Halvorsen,,12,797,Sarpsborg 08,S08,3,MID,a,,1766,4,2,5,28,0,0,0,0,0,0,4,0.000000,80,51,0.6
 277,95344,Niklas,Sandberg,Sandberg,,12,797,Sarpsborg 08,S08,3,MID,u,Overgang til FK Haugesund,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,50,0.1
-278,1994959,Aimar,Sher,Sher,,12,797,Sarpsborg 08,S08,3,MID,a,,1824,1,2,3,34,0,0,0,3,0,0,3,0.000000,59,47,0.3
+278,1994959,Aimar,Sher,Sher,,12,797,Sarpsborg 08,S08,3,MID,a,,1914,1,3,3,36,0,0,0,3,0,0,3,0.000000,64,47,0.3
 279,1857200,Mathias,Svenningsen-Grønn,Svenningsen-Grønn,,12,797,Sarpsborg 08,S08,3,MID,u,På lån til Strømmen,20,0,0,0,1,0,0,0,0,0,0,0,0.000000,2,45,0.1
 280,2017594,Carljohan,Eriksson,Eriksson,,12,797,Sarpsborg 08,S08,1,GK,u,Overgang til Nordsjælland,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,44,0.2
 281,2050918,Michael,Opoku,Opoku,,12,797,Sarpsborg 08,S08,3,MID,a,,333,0,1,1,4,0,0,0,0,0,0,0,0.000000,17,63,0.1
-282,2050990,Andreas,Nibe,Nibe,,12,797,Sarpsborg 08,S08,3,MID,a,,1584,3,0,5,28,0,0,0,0,0,0,1,0.000000,66,52,0.1
-283,107822,Bjørn Inge,Utvik,Utvik,,12,797,Sarpsborg 08,S08,2,DEF,a,,2299,0,1,5,41,0,0,0,6,1,0,13,0.000000,65,46,1.6
-284,31810,Sigurd,Rosted,Rosted,,12,797,Sarpsborg 08,S08,2,DEF,a,,976,0,2,1,18,0,0,0,2,0,0,2,0.000000,29,42,0.6
-285,1624129,Claus,Niyukuri,Niyukuri,,12,797,Sarpsborg 08,S08,2,DEF,i,Kne - Ute resten av sesongen,1403,2,5,5,23,0,0,0,2,1,0,12,0.000000,87,47,8.9
+282,2050990,Andreas,Nibe,Nibe,,12,797,Sarpsborg 08,S08,3,MID,a,,1652,3,1,5,30,0,0,0,0,0,0,1,0.000000,71,52,0.1
+283,107822,Bjørn Inge,Utvik,Utvik,,12,797,Sarpsborg 08,S08,2,DEF,a,,2389,0,1,5,43,0,0,0,6,1,0,13,0.000000,66,46,1.5
+284,31810,Sigurd,Rosted,Rosted,,12,797,Sarpsborg 08,S08,2,DEF,a,,1066,0,2,1,20,0,0,0,2,0,0,3,0.000000,31,42,0.6
+285,1624129,Claus,Niyukuri,Niyukuri,,12,797,Sarpsborg 08,S08,2,DEF,i,Kne - Ute resten av sesongen,1403,2,5,5,23,0,0,0,2,1,0,12,0.000000,87,47,8.7
 286,1779018,Jesper,Gregersen,Gregersen,,12,797,Sarpsborg 08,S08,3,MID,u,Utlån til Egersund,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,45,0.1
 287,2050851,Bop,Gueye,Gueye,,12,797,Sarpsborg 08,S08,3,MID,a,,225,0,1,0,8,0,0,0,0,0,0,0,0.000000,19,54,0.1
 288,1927033,Noa,Williams,Williams,,12,797,Sarpsborg 08,S08,3,MID,a,,1001,1,4,3,23,0,0,0,0,0,0,0,0.000000,54,61,0.4
-289,2060159,Camil,Mmaee,Mmaee,,12,797,Sarpsborg 08,S08,3,MID,a,,281,1,1,1,8,0,0,0,0,0,0,0,0.000000,20,59,0.0
+289,2060159,Camil,Mmaee,Mmaee,,12,797,Sarpsborg 08,S08,3,MID,a,,282,1,1,1,8,0,0,0,0,0,0,0,0.000000,21,59,0.0
 290,2018511,Jacob,Pryts Larsen,Pryts,,12,797,Sarpsborg 08,S08,1,GK,a,,1710,0,0,1,44,0,1,0,1,0,48,3,0.000000,41,43,2.3
 291,1621400,Jasper,Silva Torkildsen,Torkildsen,,4,117,Fredrikstad,FFK,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,39,11.1
 292,1718858,Storm,Strand-Kolbjørnsen,Strand-Kolbjørnsen,,13,261,Start,STA,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,39,0.7
-293,1629145,Altin,Ujkani,Ujkani,,13,261,Start,STA,2,DEF,a,,707,1,0,2,13,0,0,0,1,2,0,0,0.000000,23,44,0.0
+293,1629145,Altin,Ujkani,Ujkani,,13,261,Start,STA,2,DEF,a,,715,1,0,2,15,0,0,0,1,2,0,0,0.000000,23,44,0.0
 294,2027538,Omar,Jebali,Jebali,,13,261,Start,STA,2,DEF,u,Overgang til Moss,818,0,3,1,23,0,0,0,1,0,0,4,0.000000,28,42,1.3
-295,85994,John Olav,Norheim,Norheim,,13,261,Start,STA,2,DEF,a,,1846,2,0,2,48,0,0,0,2,0,0,3,0.000000,44,44,0.5
+295,85994,John Olav,Norheim,Norheim,,13,261,Start,STA,2,DEF,a,,1927,2,0,2,51,1,0,0,2,0,0,3,0.000000,43,44,0.5
 296,2018020,Sebastian,Griesbeck,Griesbeck,,13,261,Start,STA,2,DEF,a,,288,0,0,0,11,0,0,0,1,0,0,0,0.000000,6,43,0.0
 297,1561912,Kristoffer,Tønnessen,Tønnessen,,13,261,Start,STA,2,DEF,i,Legg - Trolig ute resten av sesongen,443,0,0,0,8,0,0,0,1,0,0,0,0.000000,7,44,0.3
-298,2058446,Johan,Meyer,Meyer,,13,261,Start,STA,2,DEF,a,,305,0,0,0,6,0,0,0,3,0,0,1,0.000000,6,44,0.0
+298,2058446,Johan,Meyer,Meyer,,13,261,Start,STA,2,DEF,s,Suspendert,395,0,0,0,11,0,0,0,4,0,0,1,0.000000,5,44,0.0
 299,2030215,Steve,Mvoué,Mvoué,,13,261,Start,STA,3,MID,d,Lår - 25 % sjanse for å spille,1435,2,0,3,30,0,0,0,4,0,0,2,0.000000,47,43,0.3
 300,2050509,Markus,Soomets,Soomets,,13,261,Start,STA,3,MID,u,Overgang til Kolding IF,479,0,0,0,14,0,0,0,0,0,0,0,0.000000,14,43,0.1
-301,1619929,Mikael,Ugland,Ugland,,13,261,Start,STA,3,MID,a,,1802,1,2,3,39,0,0,0,3,0,0,1,0.000000,57,48,0.2
+301,1619929,Mikael,Ugland,Ugland,,13,261,Start,STA,3,MID,s,Suspendert,1867,1,2,3,41,0,0,0,4,0,0,1,0.000000,58,48,0.2
 302,3078041,Adrian,Eftestad Nilsen,Nilsen,,13,261,Start,STA,3,MID,u,Overgang til Arendal,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,45,0.0
 303,1859290,Lukas,Hjelleset Gausdal,Gausdal,,13,261,Start,STA,3,MID,u,På lån til Sogndal,261,0,0,0,10,0,0,0,0,0,0,0,0.000000,10,43,0.1
-304,303058,Erlend,Segberg,Segberg,,13,261,Start,STA,3,MID,a,,2262,4,4,2,53,0,0,0,6,0,0,9,0.000000,89,44,1.6
+304,303058,Erlend,Segberg,Segberg,,13,261,Start,STA,3,MID,a,,2352,4,4,2,58,0,0,0,7,0,0,9,0.000000,90,44,1.6
 305,1773740,Alexander,Gurendal,Gurendal,,13,261,Start,STA,4,FWD,u,På lån til Hønefoss,52,0,0,0,2,0,0,0,1,0,0,0,0.000000,4,49,0.1
-306,1621712,Deni,Alijevitsj Dasjajev,Dasjajev,,13,261,Start,STA,2,DEF,a,,966,1,3,1,26,1,0,0,3,0,0,3,0.000000,31,44,0.2
+306,1621712,Deni,Alijevitsj Dasjajev,Dasjajev,,13,261,Start,STA,2,DEF,a,,1031,1,3,1,28,1,0,0,3,0,0,3,0.000000,32,44,0.2
 307,296226,Fredrik,Pålerud,Pålerud,,13,261,Start,STA,2,DEF,a,,176,0,0,0,7,0,0,0,1,0,0,0,0.000000,8,45,0.0
-308,1753659,Ousmane,Diallo Toure,Diallo,,13,261,Start,STA,2,DEF,a,,1590,3,0,2,44,0,0,0,4,2,0,4,0.000000,45,44,0.3
+308,1753659,Ousmane,Diallo Toure,Diallo,,13,261,Start,STA,2,DEF,a,,1624,3,0,2,47,0,0,0,4,2,0,4,0.000000,45,44,0.3
 309,1958396,Tom,Strannegård,Strannegård,,13,261,Start,STA,2,DEF,u,Overgang til FC Thun,1508,2,4,1,37,0,0,0,0,0,0,8,0.000000,57,46,0.9
 310,1821112,Felix,Kutsche Eriksen,Eriksen,,13,261,Start,STA,4,FWD,u,På lån i Ull/Kisa,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,45,0.6
-311,1788965,Marius,Nordal,Nordal,,13,261,Start,STA,4,FWD,a,,175,0,0,0,5,0,0,0,0,0,0,0,0.000000,8,45,0.6
-312,2057372,Jesper,Cornelius,Cornelius,,13,261,Start,STA,4,FWD,a,,2090,6,4,2,44,0,0,1,2,0,0,10,0.000000,93,56,4.5
-313,88873,Eirik,Schulze,Schulze,,13,261,Start,STA,3,MID,a,,1207,2,5,0,31,0,0,0,3,0,0,4,0.000000,61,57,1.0
-314,319803,Håkon,Lorentzen,Lorentzen,,13,261,Start,STA,4,FWD,a,,1813,4,4,4,36,0,0,0,0,0,0,1,0.000000,76,52,4.3
-315,1553018,Erlend,Dahl Reitan,Reitan,,13,261,Start,STA,2,DEF,a,,2200,2,0,3,50,0,0,0,7,0,0,4,0.000000,55,43,2.4
-316,1575549,Jens,Berland Husebø,Husebø,,13,261,Start,STA,2,DEF,d,Fot - 75 % sjanse for å spille,650,0,0,1,13,0,0,0,0,0,0,1,0.000000,18,43,0.2
-317,1718369,Sander,Håvik Innvær,Innvær,,14,2,Tromsø,TIL,2,DEF,a,,1169,2,1,4,26,0,0,0,4,0,0,6,0.000000,55,47,0.9
-318,1618096,Leo,Cornic,Cornic,,3,298,Brann,BRA,2,DEF,a,,1738,0,2,10,19,0,0,0,4,0,0,4,0.000000,81,63,25.1
+311,1788965,Marius,Nordal,Nordal,,13,261,Start,STA,4,FWD,a,,230,0,0,0,7,0,0,0,0,0,0,0,0.000000,9,45,0.6
+312,2057372,Jesper,Cornelius,Cornelius,,13,261,Start,STA,4,FWD,a,,2180,6,4,2,49,0,0,1,2,0,0,10,0.000000,95,56,4.5
+313,88873,Eirik,Schulze,Schulze,,13,261,Start,STA,3,MID,a,,1297,2,5,0,36,0,0,0,3,0,0,4,0.000000,63,57,1.0
+314,319803,Håkon,Lorentzen,Lorentzen,,13,261,Start,STA,4,FWD,a,,1847,4,4,4,39,0,0,0,0,0,0,1,0.000000,77,52,4.3
+315,1553018,Erlend,Dahl Reitan,Reitan,,13,261,Start,STA,2,DEF,a,,2255,2,0,3,52,0,0,0,7,0,0,4,0.000000,55,43,2.4
+316,1575549,Jens,Berland Husebø,Husebø,,13,261,Start,STA,2,DEF,a,,650,0,0,1,13,0,0,0,0,0,0,1,0.000000,18,43,0.2
+317,1718369,Sander,Håvik Innvær,Innvær,,14,2,Tromsø,TIL,2,DEF,a,,1259,2,3,5,26,0,0,0,4,0,0,8,0.000000,69,47,1.0
+318,1618096,Leo,Cornic,Cornic,,3,298,Brann,BRA,2,DEF,a,,1828,0,2,10,22,0,0,0,4,0,0,4,0.000000,82,63,25.1
 319,1660513,Tobias,Guddal,Guddal,,14,2,Tromsø,TIL,2,DEF,u,Overgang til Sparta Praha,1350,0,2,8,15,0,0,0,2,0,0,5,0.000000,67,52,15.3
-320,1637738,Vetle,Skjærvik,Skjærvik,,14,2,Tromsø,TIL,2,DEF,a,,1750,1,2,6,29,1,0,0,1,1,0,4,0.000000,65,49,5.6
-321,1772935,Isak,Vådebu,Vådebu,,14,2,Tromsø,TIL,2,DEF,a,,2121,1,1,7,42,1,0,0,1,0,0,4,0.000000,72,49,1.8
-322,1937139,Jakob,Rønning Haugaard,Rønning Haugaard,,14,2,Tromsø,TIL,1,GK,a,,2459,0,1,9,41,0,0,0,0,0,66,5,0.000000,97,50,29.3
-323,2018039,David,Edvardsson,Edvardsson,,14,2,Tromsø,TIL,3,MID,a,,2329,1,4,9,39,0,0,0,7,0,0,2,0.000000,73,48,2.3
+320,1637738,Vetle,Skjærvik,Skjærvik,,14,2,Tromsø,TIL,2,DEF,a,,1840,1,2,7,29,1,0,0,1,1,0,4,0.000000,71,49,5.6
+321,1772935,Isak,Vådebu,Vådebu,,14,2,Tromsø,TIL,2,DEF,a,,2211,1,1,8,42,1,0,0,1,0,0,4,0.000000,78,49,1.8
+322,1937139,Jakob,Rønning Haugaard,Rønning Haugaard,,14,2,Tromsø,TIL,1,GK,a,,2549,0,1,10,41,0,0,0,0,0,69,5,0.000000,104,50,29.3
+323,2018039,David,Edvardsson,Edvardsson,,14,2,Tromsø,TIL,3,MID,s,Suspendert,2419,1,4,10,39,0,0,0,8,0,0,2,0.000000,75,48,2.3
 324,1816761,Jens,Hjertø-Dahl,Hjertø-Dahl,,14,2,Tromsø,TIL,3,MID,u,Overgang til Hull City,1195,7,2,8,14,0,0,0,1,0,0,8,0.000000,84,69,21.0
-325,180293,Ruben,Yttergård Jenssen,Y. Jenssen,,14,2,Tromsø,TIL,3,MID,a,,2355,1,9,9,39,0,0,0,2,0,0,16,0.000000,109,58,10.1
+325,180293,Ruben,Yttergård Jenssen,Y. Jenssen,,14,2,Tromsø,TIL,3,MID,a,,2445,2,9,10,39,0,0,0,2,0,0,17,0.000000,118,58,10.1
 326,1777985,Daniel,Braut,Braut,,14,2,Tromsø,TIL,4,FWD,i,Ankel - Ute på ubestemt tid,684,2,1,2,13,0,0,0,0,0,0,0,0.000000,36,60,4.4
 327,58431,Ole Kristian,Lauvli,Lauvli,,14,2,Tromsø,TIL,1,GK,a,,60,0,0,0,3,0,0,0,0,0,0,0,0.000000,1,43,0.2
 328,2037634,Abubacarr Sedi,Kinteh,Kinteh,,14,2,Tromsø,TIL,2,DEF,u,Overgang til Al-Ahli Saudi FC,598,0,0,3,6,0,0,0,0,0,0,8,0.000000,34,48,2.3
-329,1875477,Mads,Mikkelsen,M. Mikkelsen,,14,2,Tromsø,TIL,3,MID,a,,8,0,0,0,0,0,0,0,0,0,0,0,0.000000,3,43,0.1
-330,2050681,Alexander,Warneryd,Warneryd,,14,2,Tromsø,TIL,2,DEF,a,,2022,6,6,7,38,0,0,0,2,2,0,15,0.000000,122,63,24.1
-331,1584648,Lars,Olden Larsen,Olden Larsen,,14,2,Tromsø,TIL,3,MID,a,,1549,1,3,7,24,0,0,0,2,0,0,2,0.000000,62,67,2.6
+329,1875477,Mads,Mikkelsen,M. Mikkelsen,,14,2,Tromsø,TIL,3,MID,a,,9,0,0,0,0,0,0,0,0,0,0,0,0.000000,4,43,0.1
+330,2050681,Alexander,Warneryd,Warneryd,,14,2,Tromsø,TIL,2,DEF,a,,2112,6,7,8,38,0,0,0,2,2,0,15,0.000000,131,63,24.2
+331,1584648,Lars,Olden Larsen,Olden Larsen,,14,2,Tromsø,TIL,3,MID,a,,1636,3,3,8,24,0,0,0,2,0,0,5,0.000000,78,67,2.6
 332,1684044,Johan,Solstad-Nøis,Solstad-Nøis,,14,2,Tromsø,TIL,3,MID,u,Lån til Lyn,7,0,0,0,0,0,0,0,0,0,0,0,0.000000,2,44,0.1
-333,1748988,Mathias,Tønnessen,Tønnessen,,14,2,Tromsø,TIL,2,DEF,a,,326,0,0,1,10,0,0,0,1,0,0,0,0.000000,10,48,0.6
-334,1656521,Jesper,Grundt,Grundt,,14,2,Tromsø,TIL,3,MID,a,,214,1,0,0,7,0,0,0,0,0,0,0,0.000000,18,58,0.0
+333,1748988,Mathias,Tønnessen,Tønnessen,,14,2,Tromsø,TIL,2,DEF,a,,336,0,0,1,10,0,0,0,1,0,0,0,0.000000,11,48,0.6
+334,1656521,Jesper,Grundt,Grundt,,14,2,Tromsø,TIL,3,MID,a,,224,1,1,0,7,0,0,0,0,0,0,0,0.000000,22,58,0.0
 335,1806511,Troy,Engseth Nyhammer,Nyhammer,,14,2,Tromsø,TIL,3,MID,i,Legg - Ute resten av sesongen,965,6,4,1,15,0,0,0,2,0,0,1,0.000000,71,58,0.3
-336,1727392,Heine,Åsen Larsen,Larsen,,14,2,Tromsø,TIL,3,MID,a,,1969,12,5,8,32,0,0,0,3,0,0,14,0.000000,146,63,19.4
+336,1727392,Heine,Åsen Larsen,Larsen,,14,2,Tromsø,TIL,3,MID,a,,2056,12,5,9,32,0,0,0,3,0,0,14,0.000000,149,63,19.3
 337,2061107,Viktor,Ekblom,Ekblom,,14,2,Tromsø,TIL,4,FWD,u,På lån til Örgryte IS,26,0,0,0,0,0,0,0,0,0,0,0,0.000000,1,64,0.1
 338,2061421,Abderrahmane,Sarr,Sarr,,14,2,Tromsø,TIL,1,GK,u,På lån til Raufoss,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,39,0.3
 339,97924,Kristoffer,Haugen,K. Haugen,,15,198,Viking,VIK,2,DEF,a,,1586,4,5,6,19,0,0,0,2,0,0,8,0.000000,102,61,5.3
@@ -344,29 +344,29 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 343,97605,Sondre,Flem Bjørshol,Bjørshol,,15,198,Viking,VIK,2,DEF,i,Kne - Ute på ubestemt tid,398,1,1,2,3,0,0,0,2,0,0,0,0.000000,31,58,2.0
 344,1704717,Henrik,Falchener,Falchener,,15,198,Viking,VIK,2,DEF,a,,1767,2,1,6,24,1,0,0,3,0,0,7,0.000000,74,63,23.6
 345,1612395,Herman,Haugen,H. Haugen,,15,198,Viking,VIK,2,DEF,a,,687,0,2,1,8,0,0,0,2,0,0,0,0.000000,35,48,0.3
-346,1662744,Henrik,Heggheim,Heggheim,,15,198,Viking,VIK,2,DEF,a,,2061,10,3,8,28,0,0,0,6,0,0,13,0.000000,153,69,37.4
+346,1662744,Henrik,Heggheim,Heggheim,,15,198,Viking,VIK,2,DEF,a,,2061,10,3,8,28,0,0,0,6,0,0,13,0.000000,153,69,37.6
 347,1779112,Tobias Saliou Moi,Séne,Moi,,15,198,Viking,VIK,3,MID,a,,1243,0,0,4,16,0,0,0,5,0,0,1,0.000000,34,44,0.3
 348,1926835,Gianni Ryan,Stensness,Stensness,,15,198,Viking,VIK,2,DEF,a,,2340,6,0,6,33,0,0,0,7,0,0,8,0.000000,104,58,8.2
 349,1784442,Vetle,Auklend,Auklend,,15,198,Viking,VIK,2,DEF,a,,956,0,4,0,16,0,0,0,1,0,0,1,0.000000,38,48,0.5
 350,1606686,Viljar,Helland Vevatne,H. Vevatne,,15,198,Viking,VIK,2,DEF,a,,106,0,0,1,0,0,0,0,0,0,0,0,0.000000,11,44,0.1
 351,1964671,Hilmir,Mikaelsson,Mikaelsson,,15,198,Viking,VIK,4,FWD,u,Overgang til SK Sigma Olomouc,92,0,0,0,2,0,0,0,0,0,0,0,0.000000,4,55,1.0
 352,2060393,Ludomir,Belko,Belko,,15,198,Viking,VIK,1,GK,a,,990,0,0,2,12,0,1,0,0,0,23,0,0.000000,38,52,4.5
-353,97901,Arild,Østbø,Østbø,,15,198,Viking,VIK,1,GK,a,,1620,0,0,5,23,0,0,0,1,0,50,6,0.000000,64,44,8.1
+353,97901,Arild,Østbø,Østbø,,15,198,Viking,VIK,1,GK,a,,1620,0,0,5,23,0,0,0,1,0,50,6,0.000000,64,44,8.0
 354,1758692,Edvin,Austbø,Austbø,,15,198,Viking,VIK,3,MID,u,Overgang til West Ham,658,2,1,3,6,0,0,0,2,0,0,0,0.000000,32,85,1.3
 355,1886738,Joe,Bell,Bell,,15,198,Viking,VIK,3,MID,a,,1417,0,3,4,22,0,0,0,3,0,0,2,0.000000,50,54,7.1
-356,2004140,Peter,Christiansen,Christiansen,,15,198,Viking,VIK,4,FWD,a,,2388,19,10,8,32,0,0,0,3,0,0,19,0.000000,178,109,38.7
+356,2004140,Peter,Christiansen,Christiansen,,15,198,Viking,VIK,4,FWD,a,,2388,19,10,8,32,0,0,0,3,0,0,19,0.000000,178,109,38.8
 357,1814041,Niklas,Fuglestad,Fuglestad,,15,198,Viking,VIK,3,MID,a,,728,4,3,2,11,0,0,0,0,0,0,3,0.000000,60,59,1.7
 358,1802598,Jakob,Segadal Hansen,Hansen,,15,198,Viking,VIK,3,MID,a,,223,0,0,0,4,0,0,0,0,0,0,0,0.000000,12,52,0.1
 359,1703697,Simen,Kvia-Egeskog,Kvia,,15,198,Viking,VIK,3,MID,a,,1826,9,4,6,19,0,0,0,2,0,0,5,0.000000,113,61,4.8
-360,91490,Zlatko,Tripic,Tripic,,15,198,Viking,VIK,3,MID,a,,2191,8,28,9,27,0,0,2,9,0,0,34,0.000000,206,127,60.8
-361,1840204,Ola,Visted,Visted,,6,306,KFUM Oslo,KFUM,3,MID,a,,844,0,1,0,17,0,0,0,2,0,0,0,0.000000,28,51,0.0
+360,91490,Zlatko,Tripic,Tripic,,15,198,Viking,VIK,3,MID,a,,2191,8,28,9,27,0,0,2,9,0,0,34,0.000000,206,127,61.0
+361,1840204,Ola,Visted,Visted,,6,306,KFUM Oslo,KFUM,3,MID,a,,847,0,1,0,17,0,0,0,2,0,0,0,0.000000,29,51,0.0
 362,1574784,Martin Ove,Roseth,Roseth,,15,198,Viking,VIK,2,DEF,i,Kne - Ute på ubestemt tid,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,55,0.1
 363,1676656,Kristoffer,Askildsen,Askildsen,,15,198,Viking,VIK,3,MID,a,,1974,5,2,7,28,0,0,0,9,1,0,9,0.000000,84,62,2.2
 364,189628,Vegard,Eggen Hedenstad,Hedenstad,,16,169882,Vålerenga,VIF,2,DEF,d,Smell - 50 % sjanse for å spille,250,0,0,0,6,0,0,0,1,0,0,0,0.000000,7,41,0.9
 365,1673569,Sebastian,Jarl,Jarl,,16,169882,Vålerenga,VIF,2,DEF,a,,1381,3,0,2,32,0,0,0,3,1,0,3,0.000000,43,44,0.7
 366,1549402,Aaron,Kiil Olsen,K. Olsen,,16,169882,Vålerenga,VIF,2,DEF,a,,2384,1,2,5,54,0,0,0,5,0,0,4,0.000000,64,44,8.4
 367,2029333,Noah,Pallas,Pallas,,16,169882,Vålerenga,VIF,2,DEF,u,På lån til Ranheim,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,45,0.0
-368,1640056,Magnus,Sjøeng,Sjøeng,,13,261,Start,STA,1,GK,a,,720,0,0,1,20,0,0,0,0,0,24,0,0.000000,18,43,1.0
+368,1640056,Magnus,Sjøeng,Sjøeng,,13,261,Start,STA,1,GK,a,,810,0,0,1,25,0,0,0,0,0,29,0,0.000000,19,43,1.0
 369,2059972,Magnus,Westergaard,Westergaard,,16,169882,Vålerenga,VIF,3,MID,a,,1519,1,1,2,40,0,0,0,4,0,0,1,0.000000,47,51,0.2
 370,2003707,Brice,Ambina,Ambina,,16,169882,Vålerenga,VIF,3,MID,a,,1009,0,1,3,15,0,0,0,4,0,0,0,0.000000,32,53,0.2
 371,1575610,Henrik,Bjørdal,Bjørdal,,15,198,Viking,VIK,3,MID,a,,2102,5,9,6,43,0,0,0,3,1,0,13,0.000000,116,63,7.3
@@ -399,11 +399,11 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 398,1723137,Erik,Frøysa,Frøysa,,1,15,Aalesund,AaFK,2,DEF,u,På lån til Raufoss,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,40,0.3
 399,1704880,Jørgen,Bøe,Bøe,,1,15,Aalesund,AaFK,2,DEF,u,På lån til Træff,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,40,0.2
 400,1541202,Philip,Aukland,Aukland,,1,15,Aalesund,AaFK,2,DEF,a,,723,0,0,0,22,0,0,0,3,0,0,0,0.000000,6,45,0.1
-401,1669076,Håkon,Hammer,Hammer,,1,15,Aalesund,AaFK,3,MID,i,Smell - Ute på ubestemt tid,721,0,2,0,23,0,0,0,1,0,0,0,0.000000,26,41,1.2
-402,1579692,Henrik,Melland,Melland,,8,177,Lillestrøm,LSK,3,MID,a,,1124,4,1,0,29,0,0,0,3,0,0,1,0.000000,53,57,0.8
+401,1669076,Håkon,Hammer,Hammer,,1,15,Aalesund,AaFK,3,MID,i,Smell - Ute på ubestemt tid,721,0,2,0,23,0,0,0,1,0,0,0,0.000000,26,41,1.3
+402,1579692,Henrik,Melland,Melland,,8,177,Lillestrøm,LSK,3,MID,a,,1192,4,1,0,31,0,0,0,3,0,0,1,0.000000,55,57,0.8
 403,1992769,Davíd,Jóhannsson,Jóhannsson,,1,15,Aalesund,AaFK,3,MID,u,På lån til Bryne,520,0,1,0,11,0,0,0,4,0,0,0,0.000000,14,49,0.1
 404,2025428,Mathias,Kristensen,Kristensen,,1,15,Aalesund,AaFK,3,MID,a,,36,0,0,0,5,0,0,0,0,0,0,0,0.000000,3,49,0.0
-405,2050493,Mathias,Christensen,Christensen,,1,15,Aalesund,AaFK,3,MID,a,,2354,12,9,1,59,0,0,0,7,0,0,18,0.000000,154,62,7.9
+405,2050493,Mathias,Christensen,Christensen,,1,15,Aalesund,AaFK,3,MID,a,,2354,12,9,1,59,0,0,0,7,0,0,18,0.000000,154,62,7.8
 406,2017671,Janus,Seehusen,Seehusen,,1,15,Aalesund,AaFK,3,MID,i,Annet - Ikke i tropp,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,44,0.0
 407,19242,Marius,Andresen,Andresen,,1,15,Aalesund,AaFK,2,DEF,d,Smell - 50 % sjanse for å spille,1355,1,2,2,30,0,0,0,6,0,0,2,0.000000,41,43,0.1
 408,175885,Kristoffer,Nessø,Nessø,,1,15,Aalesund,AaFK,2,DEF,a,,1851,0,0,1,54,0,0,0,1,0,0,0,0.000000,29,45,0.1
@@ -412,16 +412,16 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 411,2051937,Ivan,Djantou,Djantou,,1,15,Aalesund,AaFK,4,FWD,i,Annet - Ikke i tropp,237,1,1,0,7,0,0,0,0,0,0,0,0.000000,19,52,0.5
 412,2019017,Paul,Ngongo,Ngongo,,1,15,Aalesund,AaFK,4,FWD,a,,274,2,1,0,11,0,0,0,1,0,0,0,0.000000,19,55,0.1
 413,1724753,Elias,Myrlid,Myrlid,,1,15,Aalesund,AaFK,4,FWD,a,,505,1,1,0,19,0,0,0,2,0,0,0,0.000000,29,48,0.9
-414,1671654,Kristian,Lonebu,Lonebu,,9,3,Molde,MOL,4,FWD,a,,1742,15,3,1,44,0,0,0,0,0,0,7,0.000000,120,68,25.2
+414,1671654,Kristian,Lonebu,Lonebu,,9,3,Molde,MOL,4,FWD,a,,1742,15,3,1,44,0,0,0,0,0,0,7,0.000000,120,68,24.7
 415,1702406,Ulrik,Syversen,Syversen,,1,15,Aalesund,AaFK,2,DEF,a,,493,0,1,0,19,1,0,0,1,0,0,0,0.000000,7,44,0.1
-416,1584612,John Shuguto,Kitolano,J. Kitolano,,7,785,Kristiansund,KBK,2,DEF,a,,414,0,0,1,12,0,0,0,1,0,0,0,0.000000,11,43,0.1
+416,1584612,John Shuguto,Kitolano,J. Kitolano,,7,785,Kristiansund,KBK,2,DEF,a,,504,0,0,2,12,0,0,0,1,0,0,0,0.000000,17,43,0.1
 417,306201,Anders,Trondsen,Trondsen,,5,63,HamKam,HAM,3,MID,a,,698,1,0,1,13,0,0,0,2,0,0,0,0.000000,27,46,0.0
 418,1974569,Leonard,Owusu,L. Owusu,,4,117,Fredrikstad,FFK,3,MID,a,,865,0,1,0,19,0,0,0,1,0,0,0,0.000000,25,42,0.9
-419,1900515,Marcus Haagensen,Reed,Reed,,1,15,Aalesund,AaFK,4,FWD,a,,1221,11,4,2,27,0,0,0,3,0,0,15,0.000000,97,52,12.7
+419,1900515,Marcus Haagensen,Reed,Reed,,1,15,Aalesund,AaFK,4,FWD,a,,1221,11,4,2,27,0,0,0,3,0,0,15,0.000000,97,53,12.7
 420,292728,Vebjørn Alvestad,Hoff,Hoff,,9,3,Molde,MOL,3,MID,i,Kne - Ute resten av sesongen,902,1,0,2,13,0,0,0,0,0,0,1,0.000000,30,43,0.5
 421,2038349,Wolji Jalal,Abdullai,Abdullai,,9,3,Molde,MOL,4,FWD,a,,1049,3,3,1,23,0,0,0,4,0,0,2,0.000000,49,75,1.0
 422,2064331,Foster,Apetorgbor,Foster,,11,195,Sandefjord,SAN,3,MID,d,Smell - 50 % sjanse for å spille,237,1,2,0,5,0,0,0,4,0,0,0,0.000000,18,55,0.0
-423,1825220,Julian,Lægreid,Lægreid,,3,298,Brann,BRA,4,FWD,a,,144,1,2,0,2,0,0,0,0,0,0,0,0.000000,18,50,0.2
+423,1825220,Julian,Lægreid,Lægreid,,3,298,Brann,BRA,4,FWD,s,Suspendert,189,1,2,0,4,0,0,0,1,0,0,0,0.000000,18,50,0.2
 424,1850812,Aksel Nordvik,Brattøy,Brattøy,,7,785,Kristiansund,KBK,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,39,0.2
 425,2063666,Trent Toure,Koné-Doherty,Koné-Doherty,,9,3,Molde,MOL,3,MID,a,,718,6,2,0,22,0,0,1,0,0,0,3,0.000000,64,50,0.4
 426,2065583,Banhourin Chris Emmanuel,Kouakou,Kouakou,,12,797,Sarpsborg 08,S08,3,MID,u,Overgang til Ironi Tiberias,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,43,0.0
@@ -431,34 +431,34 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 430,2068160,Rabbi,Matondo,Matondo,,3,298,Brann,BRA,3,MID,u,Kontrakt avsluttet,30,0,0,0,1,0,0,0,0,0,0,0,0.000000,3,60,0.0
 431,2068039,Cheikh Mbacke,Diop,Diop,,1,15,Aalesund,AaFK,2,DEF,d,Ankel - 25 % sjanse for å spille,831,0,0,1,20,0,0,0,4,0,0,1,0.000000,13,43,0.1
 432,1,,,Duplicate,,2,4,Bodø/Glimt,B/G,4,FWD,u,,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,10,0.0
-433,2068207,Gustav,Højbjerg,Højbjerg,,11,195,Sandefjord,SAN,2,DEF,a,,625,0,0,1,15,1,0,0,1,0,0,0,0.000000,15,45,0.0
-434,1602929,Ola,Brynhildsen,Brynhildsen,,2,4,Bodø/Glimt,B/G,4,FWD,a,,1135,5,4,9,8,0,0,0,1,0,0,5,0.000000,72,93,1.7
+433,2068207,Gustav,Højbjerg,Højbjerg,,11,195,Sandefjord,SAN,2,DEF,a,,629,0,0,1,15,1,0,0,1,0,0,0,0.000000,16,45,0.0
+434,1602929,Ola,Brynhildsen,Brynhildsen,,2,4,Bodø/Glimt,B/G,4,FWD,a,,1135,5,4,9,8,0,0,0,1,0,0,5,0.000000,72,93,1.6
 435,2018916,Mame Alassane,Niang,Niang,,5,63,HamKam,HAM,4,FWD,u,Overgang til Porto,897,6,0,3,19,0,0,0,0,0,0,5,0.000000,50,54,1.9
 436,1873301,Jonathan Vonheim,Norbye,Norbye,,4,117,Fredrikstad,FFK,2,DEF,u,Lån avsluttet,467,0,0,0,9,0,0,0,1,0,0,0,0.000000,9,45,0.0
 437,1892852,Jonathan Heggem,Fugelsnes,Fugelsnes,,9,3,Molde,MOL,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,45,0.0
 438,1929792,Daniel Risan,Nakken,Nakken,,9,3,Molde,MOL,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,40,0.0
 439,1879252,Ulrik,Hald-Hernes,Hald-Hernes,,10,145,Rosenborg,RBK,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,40,0.0
-440,1945154,Patrick Robert,Metcalfe,Metcalfe,,5,63,HamKam,HAM,3,MID,d,Smell - 50 % sjanse for å spille,1944,2,6,5,39,0,0,0,3,0,0,3,0.000000,77,49,0.1
+440,1945154,Patrick Robert,Metcalfe,Metcalfe,,5,63,HamKam,HAM,3,MID,a,,2006,2,6,5,41,0,0,0,3,0,0,3,0.000000,79,49,0.1
 441,1723987,Igor Fabian,Gosik,Gosik,,9,3,Molde,MOL,4,FWD,a,,65,0,0,0,1,0,0,0,0,0,0,0,0.000000,2,50,0.0
 442,1810658,Sigurd Jacobsen,Prestmo,Prestmo,,14,2,Tromsø,TIL,3,MID,i,Smell - Ute på ubestemt tid,27,0,0,0,0,0,0,0,0,0,0,0,0.000000,3,45,0.0
 443,1888487,Jacob Nordbø,Middelthon,Nordbø Middelthon,,15,198,Viking,VIK,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,44,0.0
 444,1932127,Arn-Sebastian,Wiik Escobar,Wiik Escobar,,15,198,Viking,VIK,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,40,0.0
 445,2065152,Kelvin Ansah,Frimpong,Frimpong,,15,198,Viking,VIK,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,60,0.0
-446,2068206,David Akparakpa,Benjamin,Benjamin,,5,63,HamKam,HAM,4,FWD,a,,790,0,2,3,18,0,0,0,1,0,0,0,0.000000,29,55,0.1
+446,2068206,David Akparakpa,Benjamin,Benjamin,,5,63,HamKam,HAM,4,FWD,a,,817,0,2,3,19,0,0,0,1,0,0,0,0.000000,30,55,0.1
 447,1611076,Erlend,Jacobsen,Jacobsen,,15,198,Viking,VIK,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,40,0.0
 448,1618831,Joshua Gaston,Kitolano,Kitolano,,2,4,Bodø/Glimt,B/G,3,MID,d,Smell - 50 % sjanse for å spille,288,2,0,1,4,0,0,0,1,0,0,2,0.000000,23,62,0.0
 449,1857440,Daniel Johan,Skaarud,Skaarud,,11,195,Sandefjord,SAN,3,MID,a,,21,0,0,0,1,0,0,0,0,0,0,0,0.000000,2,55,0.0
-450,2080838,Isak Mikael,Dahlqvist,Dahlqvist,,14,2,Tromsø,TIL,2,DEF,a,,419,0,2,0,9,0,0,0,1,0,0,0,0.000000,14,47,0.1
-451,2079073,Gabriel Juty,Wesseh,Wesseh,,4,117,Fredrikstad,FFK,3,MID,a,,704,4,2,2,16,0,0,0,1,0,0,8,0.000000,54,55,0.5
-452,103279,MARIUS,LODE,Lode,,12,797,Sarpsborg 08,S08,2,DEF,a,,961,0,0,1,21,0,0,0,1,0,0,0,0.000000,19,45,0.0
-453,2080781,Gustav,Nordh,Nordh,,8,177,Lillestrøm,LSK,3,MID,a,,348,0,2,2,3,0,0,0,0,0,0,0,0.000000,20,60,0.0
+450,2080838,Isak Mikael,Dahlqvist,Dahlqvist,,14,2,Tromsø,TIL,2,DEF,a,,419,0,2,0,9,0,0,0,1,0,0,0,0.000000,14,46,0.1
+451,2079073,Gabriel Juty,Wesseh,Wesseh,,4,117,Fredrikstad,FFK,3,MID,a,,764,4,2,2,17,0,0,0,1,0,0,8,0.000000,56,55,0.5
+452,103279,MARIUS,LODE,Lode,,12,797,Sarpsborg 08,S08,2,DEF,a,,962,0,0,1,21,0,0,0,1,0,0,0,0.000000,20,45,0.0
+453,2080781,Gustav,Nordh,Nordh,,8,177,Lillestrøm,LSK,3,MID,a,,381,0,2,2,5,0,0,0,0,0,0,0,0.000000,21,60,0.0
 454,2080832,Luca,Podlech,Podlech,,1,15,Aalesund,AaFK,1,GK,i,Rygg - Trolig ute resten av sesongen,1045,0,0,1,29,0,2,0,2,0,49,0,0.000000,34,45,0.2
 455,2030842,Ieltsin Jeronimo,Semedo Camões,Camões,,14,2,Tromsø,TIL,4,FWD,u,Utlån til Slạsk,79,2,1,0,2,0,0,0,0,0,0,0,0.000000,15,75,0.1
 456,2080836,Romano Ceciel,Postema,Postema,,15,198,Viking,VIK,4,FWD,a,,97,0,1,0,4,0,0,0,0,0,0,0,0.000000,11,77,0.0
 457,2080837,Amin,Cosic,Cosic,,15,198,Viking,VIK,3,MID,a,,200,0,0,0,3,0,0,0,0,0,0,0,0.000000,9,65,0.0
 458,1687338,Mathias Johan Fjørtoft,Løvik,Fjørtoft Løvik,,9,3,Molde,MOL,2,DEF,a,,695,0,2,0,14,0,0,0,5,0,0,0,0.000000,20,52,0.1
 459,2018118,Seydina Mohamed,Diop,Diop,,9,3,Molde,MOL,3,MID,i,Smell - Ute resten av sesongen,55,1,0,0,1,0,0,0,0,0,0,0,0.000000,8,67,0.0
-460,1566067,Olaus Jair,Skarsem,Skarsem,,12,797,Sarpsborg 08,S08,3,MID,a,,1154,3,1,1,23,0,0,0,2,0,0,6,0.000000,52,55,0.0
+460,1566067,Olaus Jair,Skarsem,Skarsem,,12,797,Sarpsborg 08,S08,3,MID,a,,1244,3,1,1,25,0,0,0,2,0,0,8,0.000000,56,55,0.0
 461,2080757,Devon Lloyd,Koswal,Koswal,,11,195,Sandefjord,SAN,2,DEF,i,Kne - Ute resten av sesongen,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,45,0.0
 462,1886121,Oscar,Skari-Hansen,Skari-Hansen,,4,117,Fredrikstad,FFK,3,MID,a,,33,0,0,0,0,0,0,0,0,0,0,0,0.000000,1,45,0.0
 463,1912765,Magnus Mevik,Eidal,Eidal,,12,797,Sarpsborg 08,S08,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,40,0.0
@@ -466,7 +466,7 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 465,2006014,Mathias Dahl,Sauer,Sauer,,11,195,Sandefjord,SAN,3,MID,a,,72,1,1,0,0,0,0,0,0,0,0,0,0.000000,12,55,0.0
 466,2018174,Mads,Enggård,Enggård,,9,3,Molde,MOL,3,MID,u,Overgang til Mjällby,37,0,0,0,1,0,0,0,0,0,0,0,0.000000,2,55,0.0
 467,1854824,Joachim,Prent-Eckbo,Prent-Eckbo,,6,306,KFUM Oslo,KFUM,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,40,0.0
-468,2080856,Jakub,Jezierski,Jezierski,,4,117,Fredrikstad,FFK,3,MID,a,,182,0,0,0,7,0,0,0,0,0,0,0,0.000000,8,50,0.0
+468,2080856,Jakub,Jezierski,Jezierski,,4,117,Fredrikstad,FFK,3,MID,a,,211,0,0,0,8,0,0,0,0,0,0,0,0.000000,9,50,0.0
 469,1968254,Danilo Andres,Al-Saed,Al-Saed,,5,63,HamKam,HAM,3,MID,d,Lår - 50 % sjanse for å spille,240,1,0,0,9,0,0,0,0,0,0,0,0.000000,17,47,0.0
 470,1858373,Henrik Barstad,Skretteberg,Skretteberg,,11,195,Sandefjord,SAN,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,40,0.0
 471,1925147,Nikolai,Finset,Finset,,7,785,Kristiansund,KBK,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,45,0.0
@@ -474,19 +474,19 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 473,1827354,Fillip Voster,Botnen,Botnen,,15,198,Viking,VIK,2,DEF,u,På lån til Sandnes Ulf,4,0,0,0,0,0,0,0,0,0,0,0,0.000000,1,45,0.0
 474,1857313,Kasper Johansen,Solhaug,Solhaug,,2,4,Bodø/Glimt,B/G,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,45,0.0
 475,2080865,Santino David Joseph Isaiah O,Samuyiwa,Samuyiwa,,13,261,Start,STA,4,FWD,a,,108,0,0,0,2,0,0,0,1,0,0,0,0.000000,4,47,0.0
-476,312226,Sander,Svendsen,S. Svendsen,,7,785,Kristiansund,KBK,3,MID,a,,920,1,1,2,21,0,0,0,0,0,0,2,0.000000,35,54,0.0
-477,1883525,Aleksander Lilletun,Elvebu,Elvebu,,14,2,Tromsø,TIL,3,MID,a,,1,0,0,0,0,0,0,0,0,0,0,0,0.000000,1,50,0.0
+476,312226,Sander,Svendsen,S. Svendsen,,7,785,Kristiansund,KBK,3,MID,a,,950,2,1,2,21,0,0,0,0,0,0,2,0.000000,41,54,0.0
+477,1883525,Aleksander Lilletun,Elvebu,Elvebu,,14,2,Tromsø,TIL,3,MID,a,,3,1,0,0,0,0,0,0,0,0,0,0,0.000000,7,50,0.0
 478,1941454,Benjamin,Myrvold,Myrvold,,14,2,Tromsø,TIL,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,45,0.0
 479,1913966,Isaiah Zion Kabi,Skovsgaard,Skovsgaard,,6,306,KFUM Oslo,KFUM,4,FWD,a,,37,0,1,0,1,0,0,0,0,0,0,0,0.000000,6,45,0.3
 480,1787276,Darian Weber,Mink,Mink,,6,306,KFUM Oslo,KFUM,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,40,0.0
 481,1887422,Daniel Bayam,Sylte,Sylte,,9,3,Molde,MOL,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,40,0.0
-482,1794636,Brage,Haugen,Haugen,,3,298,Brann,BRA,3,MID,a,,62,0,1,1,1,0,0,0,0,0,0,1,0.000000,8,50,0.0
+482,1794636,Brage,Haugen,Haugen,,3,298,Brann,BRA,3,MID,a,,89,0,1,1,1,0,0,0,0,0,0,1,0.000000,9,50,0.0
 483,1541530,Jesper Norman,Daland,Daland,,15,198,Viking,VIK,2,DEF,a,,311,0,0,0,5,0,0,0,0,1,0,0,0.000000,4,54,0.0
 484,1851742,Sander Åke Andreas,Lønning,Lønning,,16,169882,Vålerenga,VIF,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,45,0.0
-485,2080978,Filip,Manojlovic,Manojlovic,,13,261,Start,STA,1,GK,d,Arm - 50 % sjanse for å spille,360,0,0,1,4,0,0,0,0,0,17,0,0.000000,15,42,0.0
-486,2080783,Oluwaseun Ayoola,Akanji,Akanji,,8,177,Lillestrøm,LSK,3,MID,a,,9,0,0,0,0,0,0,0,0,0,0,0,0.000000,1,50,0.0
-487,1671868,Oscar,Kapskarmo,Kapskarmo,,11,195,Sandefjord,SAN,4,FWD,a,,763,3,2,2,18,0,0,0,1,0,0,4,0.000000,40,51,0.7
-488,1987371,Duarte Miguel,Ramos Moreira,Moreira,,5,63,HamKam,HAM,4,FWD,a,,308,0,0,0,11,0,0,0,0,0,0,0,0.000000,12,46,0.1
+485,2080978,Filip,Manojlovic,Manojlovic,,13,261,Start,STA,1,GK,a,,360,0,0,1,4,0,0,0,0,0,17,0,0.000000,15,42,0.0
+486,2080783,Oluwaseun Ayoola,Akanji,Akanji,,8,177,Lillestrøm,LSK,3,MID,a,,77,0,0,0,2,0,0,0,0,0,0,0,0.000000,3,50,0.0
+487,1671868,Oscar,Kapskarmo,Kapskarmo,,11,195,Sandefjord,SAN,4,FWD,a,,830,4,2,2,21,0,0,0,1,0,0,4,0.000000,46,51,0.7
+488,1987371,Duarte Miguel,Ramos Moreira,Moreira,,5,63,HamKam,HAM,4,FWD,a,,370,0,0,0,13,0,0,0,0,0,0,0,0.000000,14,46,0.1
 489,1693409,Tobias Borchgrevink,Børkeeiet,Børkeeiet,,11,195,Sandefjord,SAN,3,MID,a,,851,1,0,2,16,0,0,0,3,1,0,6,0.000000,26,45,0.1
 490,1665224,Jacob Blixt,Flaten,Flaten,,6,306,KFUM Oslo,KFUM,3,MID,d,Smell - 50 % sjanse for å spille,194,0,0,0,5,0,0,0,1,1,0,0,0.000000,0,45,0.0
 491,43825,Ghayas,Zahid,Zahid,,16,169882,Vålerenga,VIF,3,MID,a,,663,0,1,1,16,0,0,0,3,0,0,0,0.000000,20,60,0.0
@@ -497,39 +497,39 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 496,1821985,Tobias,Leikanger,Leikanger,,1,15,Aalesund,AaFK,3,MID,a,,5,0,0,0,0,0,0,0,0,0,0,0,0.000000,1,45,0.0
 497,1866169,Abdoulie,Jatta,Jatta,,16,169882,Vålerenga,VIF,3,MID,a,,6,0,0,0,0,0,0,0,0,0,0,0,0.000000,1,45,0.0
 498,1963982,Leon Sansah Dechor,Hien,Hien,,14,2,Tromsø,TIL,2,DEF,a,,660,0,0,1,18,0,0,0,1,1,0,0,0.000000,9,48,0.0
-499,94385,Zymer,Bytyqi,Bytyqi,,7,785,Kristiansund,KBK,3,MID,a,,654,2,5,2,17,0,0,0,0,0,0,9,0.000000,55,55,0.4
+499,94385,Zymer,Bytyqi,Bytyqi,,7,785,Kristiansund,KBK,3,MID,a,,713,2,7,2,17,0,0,0,0,0,0,9,0.000000,62,55,0.5
 500,2081514,Vince Chijioke,Osuji,Osuji,,14,2,Tromsø,TIL,2,DEF,a,,231,0,0,1,3,0,0,0,2,0,0,0,0.000000,10,40,0.1
 501,2081093,Mark,Mampassi,Mampassi,,10,145,Rosenborg,RBK,2,DEF,a,,132,0,0,1,1,0,0,0,0,0,0,0,0.000000,10,45,0.0
-502,2081763,Nicolas,Koutsakos,Koutsakos,,13,261,Start,STA,4,FWD,a,,415,1,0,2,11,0,0,1,0,0,0,0,0.000000,16,47,0.1
-503,2081857,Nikola,Jojic,Jojic,,13,261,Start,STA,3,MID,a,,55,0,0,0,5,0,0,0,0,0,0,0,0.000000,4,50,0.0
+502,2081763,Nicolas,Koutsakos,Koutsakos,,13,261,Start,STA,4,FWD,a,,439,1,0,2,14,0,0,1,0,0,0,0,0.000000,17,47,0.1
+503,2081857,Nikola,Jojic,Jojic,,13,261,Start,STA,3,MID,a,,79,0,0,0,8,0,0,0,0,0,0,0,0.000000,5,50,0.0
 504,1690824,Bryan Benjamin,Fiabema,Fiabema,,4,117,Fredrikstad,FFK,4,FWD,d,Rygg - 50 % sjanse for å spille,471,3,0,1,10,0,0,0,1,0,0,1,0.000000,24,55,0.3
-505,2081879,Ervin,Gigovic,Gigovic,,11,195,Sandefjord,SAN,3,MID,a,,562,1,1,1,13,0,0,0,2,1,0,2,0.000000,21,50,0.0
-506,2082043,Gustav Ørsøe,Christensen,Christensen,,7,785,Kristiansund,KBK,3,MID,a,,672,1,1,1,18,0,0,0,2,0,0,2,0.000000,27,50,0.0
-507,2051972,Neraysho Meritchio,Kasanwirjo,Kasanwirjo,,3,298,Brann,BRA,2,DEF,a,,768,0,0,2,15,0,0,0,2,0,0,1,0.000000,20,50,0.1
+505,2081879,Ervin,Gigovic,Gigovic,,11,195,Sandefjord,SAN,3,MID,a,,629,1,1,1,16,0,0,0,2,1,0,2,0.000000,23,50,0.0
+506,2082043,Gustav Ørsøe,Christensen,Christensen,,7,785,Kristiansund,KBK,3,MID,a,,757,1,1,2,18,0,0,0,2,0,0,2,0.000000,30,50,0.0
+507,2051972,Neraysho Meritchio,Kasanwirjo,Kasanwirjo,,3,298,Brann,BRA,2,DEF,a,,858,0,0,2,18,0,0,0,2,0,0,1,0.000000,21,50,0.1
 508,1971937,Johannes,Grummedal-Engenes,Grummedal-Engenes,,13,261,Start,STA,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,40,0.0
-509,1850376,Luca,Høyland,Høyland,,12,797,Sarpsborg 08,S08,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,45,0.0
+509,1850376,Luca,Høyland,Høyland,,12,797,Sarpsborg 08,S08,2,DEF,a,,1,0,0,0,0,0,0,0,0,0,0,0,0.000000,1,45,0.0
 510,1869307,Philip Emblem,Storås,Storås,,1,15,Aalesund,AaFK,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,40,0.1
 511,1655466,Joel,Mugisha,Mvuka,,2,4,Bodø/Glimt,B/G,3,MID,a,,150,1,0,0,4,0,0,0,0,0,0,1,0.000000,13,65,0.0
-512,1968433,Karl Filip,Ottosson,Ottosson,,8,177,Lillestrøm,LSK,3,MID,a,,714,0,3,4,10,0,0,0,0,0,0,4,0.000000,35,44,0.2
+512,1968433,Karl Filip,Ottosson,Ottosson,,8,177,Lillestrøm,LSK,3,MID,a,,804,0,3,4,14,0,0,0,1,0,0,4,0.000000,36,44,0.2
 513,1671785,Mathias Ullereng,Kjølø,Kjølø,,10,145,Rosenborg,RBK,3,MID,a,,547,0,0,2,8,0,0,0,2,0,0,0,0.000000,16,50,0.0
-514,1858354,Sander Aske,Granheim,Granheim,,13,261,Start,STA,2,DEF,a,,810,0,1,2,20,0,0,0,0,0,0,1,0.000000,22,45,0.0
-515,1885541,Liam Christopher,West,West,,4,117,Fredrikstad,FFK,3,MID,a,,467,0,0,0,13,0,0,0,0,0,0,0,0.000000,13,55,0.0
+514,1858354,Sander Aske,Granheim,Granheim,,13,261,Start,STA,2,DEF,a,,900,0,1,2,25,0,0,0,0,0,0,1,0.000000,22,45,0.0
+515,1885541,Liam Christopher,West,West,,4,117,Fredrikstad,FFK,3,MID,a,,557,0,0,0,15,0,0,0,0,0,0,0,0.000000,15,55,0.0
 516,161591,Sander Erik,Kartum,Kartum,,1,15,Aalesund,AaFK,3,MID,a,,392,0,2,0,13,0,0,0,1,0,0,0,0.000000,17,50,0.0
 517,1646897,Isak Gabriel,Skotheim,Skotheim,,1,15,Aalesund,AaFK,3,MID,a,,560,1,1,2,17,0,0,0,0,0,0,2,0.000000,28,47,0.0
 518,1854000,Øystein Robinsønn,Norheim,Norheim,,14,2,Tromsø,TIL,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,40,0.0
-519,1621045,Morten,Bjørlo,Bjørlo,,14,2,Tromsø,TIL,3,MID,a,,616,2,1,1,15,0,0,0,1,0,0,4,0.000000,34,62,0.1
+519,1621045,Morten,Bjørlo,Bjørlo,,14,2,Tromsø,TIL,3,MID,a,,695,2,1,2,15,0,0,0,1,0,0,4,0.000000,37,62,0.1
 520,1750043,Dennis,Gjengaar,Gjengaar,,16,169882,Vålerenga,VIF,3,MID,a,,877,0,2,2,18,0,0,0,3,0,0,2,0.000000,27,58,0.0
 521,1662146,Nikolai Jakobsen,Hristov,Hristov,,14,2,Tromsø,TIL,4,FWD,a,,14,0,0,0,1,0,0,0,0,0,0,0,0.000000,3,54,0.0
 522,2082437,Essien Elijah Gerrit,Bassey,Bassey,,15,198,Viking,VIK,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,54,0.0
-523,1579300,Erik,Botheim,Botheim,,15,198,Viking,VIK,4,FWD,a,,843,6,3,3,15,0,0,1,2,0,0,2,0.000000,52,96,3.6
-524,1573045,Vegard Østraat,Erlien,Erlien,,14,2,Tromsø,TIL,4,FWD,a,,356,1,0,1,9,0,0,0,1,0,0,0,0.000000,14,72,0.1
+523,1579300,Erik,Botheim,Botheim,,15,198,Viking,VIK,4,FWD,a,,843,6,3,3,15,0,0,1,2,0,0,2,0.000000,52,96,3.7
+524,1573045,Vegard Østraat,Erlien,Erlien,,14,2,Tromsø,TIL,4,FWD,a,,358,1,1,1,9,0,0,0,1,0,0,0,0.000000,18,72,0.1
 525,2082021,Assan,Sanyang,Sanyang,,2,4,Bodø/Glimt,B/G,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,50,0.0
-526,2082446,Marius,Elvius,Elvius,,7,785,Kristiansund,KBK,2,DEF,a,,900,2,1,2,26,1,0,0,1,0,0,5,0.000000,33,45,1.0
+526,2082446,Marius,Elvius,Elvius,,7,785,Kristiansund,KBK,2,DEF,a,,990,2,2,3,26,1,0,0,1,0,0,5,0.000000,42,45,1.0
 527,1877286,Elias,Molund,Molund,,14,2,Tromsø,TIL,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,40,0.0
 528,2082438,Musa,Jatta,Jatta,,14,2,Tromsø,TIL,2,DEF,a,,134,0,0,0,6,0,0,0,1,0,0,0,0.000000,0,50,0.0
-529,1784494,Brage,Tobiassen,Tobiassen,,6,306,KFUM Oslo,KFUM,3,MID,a,,200,0,0,0,9,0,0,0,0,0,0,0,0.000000,7,45,0.0
+529,1784494,Brage,Tobiassen,Tobiassen,,6,306,KFUM Oslo,KFUM,3,MID,a,,212,0,0,0,10,0,0,0,0,0,0,0,0.000000,8,45,0.0
 530,1948994,Andreas Kilhus,Wilhelmsen,Wilhelmsen,,3,298,Brann,BRA,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,39,0.0
-531,2004943,Joao Paulo,Rodrigues Barros,Barros,,5,63,HamKam,HAM,2,DEF,a,,454,0,1,2,7,0,0,0,2,0,0,3,0.000000,22,45,0.0
+531,2004943,Joao Paulo,Rodrigues Barros,Barros,,5,63,HamKam,HAM,2,DEF,a,,544,0,1,2,10,0,0,0,3,0,0,3,0.000000,22,45,0.0
 532,1872686,Storm Karlsson,Knutsen,Knutsen,,1,15,Aalesund,AaFK,4,FWD,a,,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,45,0.0
 533,43862,Håvard Kallevik,Nielsen,Nielsen,,16,169882,Vålerenga,VIF,4,FWD,a,,202,2,3,0,4,0,0,0,1,0,0,2,0.000000,25,48,0.1
 534,81662,Elbasan,Rashani,Rashani,,16,169882,Vålerenga,VIF,3,MID,a,,11,0,0,0,0,0,0,0,1,0,0,0,0.000000,1,60,0.0
@@ -551,3 +551,6 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 550,1929658,Emil Skarprud,Molnes,Molnes,,6,306,KFUM Oslo,KFUM,3,MID,a,,6,0,0,0,0,0,0,0,0,0,0,0,0.000000,1,45,0.0
 551,1905909,Håkon Melås,Hellesøy,Hellesøy,,3,298,Brann,BRA,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,40,0.0
 552,1861418,Mohamed el,Fezani,Fezani,,16,169882,Vålerenga,VIF,3,MID,a,,14,0,1,0,1,0,0,0,0,0,0,0,0.000000,4,45,0.0
+553,1826732,Kristian,Skuseth,Skuseth,,9,3,Molde,MOL,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,45,0.0
+554,1857557,Elias Toft,Nordrum,Nordrum,,4,117,Fredrikstad,FFK,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,40,0.0
+555,1907328,Olav Dobloug,Mengshoel,Mengshoel,,5,63,HamKam,HAM,4,FWD,a,,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,45,0.0
