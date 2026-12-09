@@ -2,11 +2,11 @@
   "last_closed_gw": 29,
   "season": 2026,
   "current_gw": 29,
-  "fetch_type": "gw_closure",
+  "fetch_type": "none",
   "expected_count": 555,
   "fetched_count": 555,
   "failed_ids": [],
   "completed": true,
-  "last_run": "2026-12-08T16:46:42.929316+00:00",
-  "event_status": "event-status unavailable"
+  "last_run": "2026-12-09T02:31:03.772247+00:00",
+  "reason": "GW29 closure already recorded"
 }
