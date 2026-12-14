@@ -393,7 +393,7 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 392,1604032,Kristoffer,Klaesson,Klaesson,,1,15,Aalesund,AaFK,1,GK,u,Lagt opp,990,0,0,0,20,0,1,0,2,0,40,0,0.000000,28,46,6.1
 393,1615177,Tor Erik,Larsen,Larsen,,1,15,Aalesund,AaFK,1,GK,i,Smell,394,0,0,0,13,0,0,0,1,0,21,0,0.000000,7,39,3.1
 394,2057342,Emil,Engqvist,Engqvist,,1,15,Aalesund,AaFK,2,DEF,i,Smell,855,0,0,0,34,1,0,0,2,0,0,0,0.000000,5,43,0.1
-395,2024803,Ólafur,Gudmundsson,Gudmundsson,,1,15,Aalesund,AaFK,2,DEF,a,,1759,0,0,2,42,0,0,0,5,1,0,2,0.000000,25,43,0.1
+395,2024803,Ólafur,Gudmundsson,Gudmundsson,,1,15,Aalesund,AaFK,2,DEF,a,,1759,0,0,2,42,0,0,0,5,1,0,4,0.000000,27,43,0.1
 396,1809949,Simen,Haram,Haram,,1,15,Aalesund,AaFK,2,DEF,a,,1073,0,1,1,23,0,0,0,2,0,0,1,0.000000,26,44,0.1
 397,1754125,Aleksander,Hammer Kjelsen,Kjelsen,,1,15,Aalesund,AaFK,2,DEF,s,Suspendert,1578,0,0,1,39,0,0,0,4,0,0,0,0.000000,22,44,0.3
 398,1723137,Erik,Frøysa,Frøysa,,1,15,Aalesund,AaFK,2,DEF,u,På lån til Raufoss,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,40,0.3
@@ -403,11 +403,11 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 402,1579692,Henrik,Melland,Melland,,8,177,Lillestrøm,LSK,3,MID,a,,1216,4,1,0,33,0,0,0,3,0,0,1,0.000000,56,57,0.8
 403,1992769,Davíd,Jóhannsson,Jóhannsson,,1,15,Aalesund,AaFK,3,MID,u,På lån til Bryne,520,0,1,0,11,0,0,0,4,0,0,0,0.000000,14,49,0.1
 404,2025428,Mathias,Kristensen,Kristensen,,1,15,Aalesund,AaFK,3,MID,a,,36,0,0,0,5,0,0,0,0,0,0,0,0.000000,3,49,0.0
-405,2050493,Mathias,Christensen,Christensen,,1,15,Aalesund,AaFK,3,MID,a,,2426,12,10,2,59,0,0,0,7,0,0,18,0.000000,160,62,7.6
+405,2050493,Mathias,Christensen,Christensen,,1,15,Aalesund,AaFK,3,MID,a,,2426,12,10,2,59,0,0,0,7,0,0,19,0.000000,161,62,7.6
 406,2017671,Janus,Seehusen,Seehusen,,1,15,Aalesund,AaFK,3,MID,i,Annet - Ikke i tropp,0,0,0,0,0,0,0,0,0,0,0,0,0.000000,0,44,0.0
 407,19242,Marius,Andresen,Andresen,,1,15,Aalesund,AaFK,2,DEF,i,Smell,1355,1,2,2,30,0,0,0,6,0,0,2,0.000000,41,43,0.1
 408,175885,Kristoffer,Nessø,Nessø,,1,15,Aalesund,AaFK,2,DEF,i,Hånd,1851,0,0,1,54,0,0,0,1,0,0,0,0.000000,29,45,0.1
-409,1646963,Jakob,Nyland Ørsahl,Ørsahl,,1,15,Aalesund,AaFK,2,DEF,a,,722,2,4,1,14,0,0,0,1,0,0,0,0.000000,44,47,0.3
+409,1646963,Jakob,Nyland Ørsahl,Ørsahl,,1,15,Aalesund,AaFK,2,DEF,a,,722,2,4,1,14,0,0,0,1,0,0,3,0.000000,47,47,0.3
 410,1763178,Endre,Osenbroch,Osenbroch,,1,15,Aalesund,AaFK,3,MID,a,,1724,5,11,1,44,0,0,0,3,0,0,8,0.000000,109,44,4.4
 411,2051937,Ivan,Djantou,Djantou,,1,15,Aalesund,AaFK,4,FWD,i,Annet - Ikke i tropp,237,1,1,0,7,0,0,0,0,0,0,0,0.000000,19,52,0.5
 412,2019017,Paul,Ngongo,Ngongo,,1,15,Aalesund,AaFK,4,FWD,a,,356,2,1,1,11,0,0,0,1,0,0,0,0.000000,21,55,0.1
