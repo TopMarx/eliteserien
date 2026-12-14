@@ -1,21 +1,5 @@
 {
-  "fixtures": [
-    {
-      "id": 234,
-      "code": 8986363,
-      "team_h": 4,
-      "team_h_score": null,
-      "team_a": 9,
-      "team_a_score": null,
-      "event": 30,
-      "finished": false,
-      "minutes": 0,
-      "provisional_start_time": false,
-      "kickoff_time": "2026-12-13T16:00:00Z",
-      "event_name": "Runde 30",
-      "is_home": true
-    }
-  ],
+  "fixtures": [],
   "history": [
     {
       "element": 451,
@@ -526,6 +510,36 @@
       "selected": 223,
       "transfers_in": 107,
       "transfers_out": 4
+    },
+    {
+      "element": 451,
+      "fixture": 234,
+      "opponent_team": 9,
+      "total_points": 9,
+      "was_home": true,
+      "kickoff_time": "2026-12-13T16:00:00Z",
+      "team_h_score": 2,
+      "team_a_score": 2,
+      "round": 30,
+      "modified": false,
+      "minutes": 90,
+      "goals_scored": 1,
+      "assists": 0,
+      "clean_sheets": 0,
+      "goals_conceded": 2,
+      "penalties_saved": 0,
+      "penalties_missed": 0,
+      "yellow_cards": 0,
+      "red_cards": 0,
+      "saves": 0,
+      "bonus": 2,
+      "own_goals": 0,
+      "opta_index": "0.000000",
+      "value": 55,
+      "transfers_balance": 18,
+      "selected": 217,
+      "transfers_in": 38,
+      "transfers_out": 20
     }
   ],
   "history_past": []
